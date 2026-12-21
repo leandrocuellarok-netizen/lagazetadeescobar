@@ -463,15 +463,23 @@ def validate_archive_group_map(archive_html: str, articles: list[dict]) -> dict[
         )
     return mapping
 
+def is_in_archive_scope(article: dict) -> bool:
+    """Keep district and official locality stories; retain regional corrections outside the archive."""
+    return article.get("locality") in (*LOCALITIES, "Partido de Escobar")
+
+
 def main() -> None:
     if not ARCHIVE_FILE.exists():
         raise FileNotFoundError("No se encontró noticias/index.html")
 
-    articles = []
+    all_articles = []
     for path in sorted(NEWS_DIR.glob("*.html")):
         if path.name == "index.html":
             continue
-        articles.append(parse_article_html(path.read_text(encoding="utf-8"), path.name))
+        all_articles.append(parse_article_html(path.read_text(encoding="utf-8"), path.name))
+
+    articles = [article for article in all_articles if is_in_archive_scope(article)]
+    excluded = [article["path"] for article in all_articles if not is_in_archive_scope(article)]
 
     archive_html = ARCHIVE_FILE.read_text(encoding="utf-8")
     archive_count = len(re.findall(r'<article class="archive-item">', archive_html))
@@ -493,6 +501,7 @@ def main() -> None:
     )
     print(json.dumps({
         "published_count": dashboard["published_count"],
+        "excluded_out_of_scope_pages": excluded,
         "source_documented_count": dashboard["source_documented_count"],
         "source_missing_count": dashboard["source_missing_count"],
         "source_consulted_at_count": dashboard["source_consulted_at_count"],
