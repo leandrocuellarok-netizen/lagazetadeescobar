@@ -600,11 +600,12 @@ def run():
 
     home = HOME_FILE.read_text(encoding="utf-8")
     block = render_home_section(data)
-    if START_MARKER not in home or END_MARKER not in home:
-        raise RuntimeError("Faltan los marcadores del radar en index.html; se evita sobrescribir la portada.")
-    before, rest = home.split(START_MARKER, 1)
-    _, after = rest.split(END_MARKER, 1)
-    HOME_FILE.write_text(before + block + after, encoding="utf-8")
+    if START_MARKER in home and END_MARKER in home:
+        before, rest = home.split(START_MARKER, 1)
+        _, after = rest.split(END_MARKER, 1)
+        HOME_FILE.write_text(before + block + after, encoding="utf-8")
+    else:
+        print("La portada no contiene el bloque opcional del radar; se conserva sin cambios y se actualiza la página independiente.")
 
     RADAR_FILE.parent.mkdir(parents=True, exist_ok=True)
     RADAR_FILE.write_text(render_radar_page(data), encoding="utf-8")
