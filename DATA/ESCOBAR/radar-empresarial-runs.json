@@ -4207,6 +4207,61 @@
         "https://www.infoban.com.ar/01/12/2026/abrio-un-nuevo-mayorista-en-escobar-y-genero-150-puestos-de-trabajo/"
       ],
       "notes": "Sin publicación nueva: la ronda multisectorial de Ingeniero Maschwitz ya tiene ficha individual en el archivo y la apertura de Vital en Belén de Escobar también está publicada. La nota municipal del 16/11 documenta trabajos en Garín, Maquinista Savio e Ingeniero Maschwitz y visita a Ecosan en Loma Verde; es cobertura de una misma recorrida y no se fragmenta en piezas repetidas. La apertura de Vital fue hallada en InfoBAN, pero el sitio no permitió abrir la nota para corroboración directa. No se identificó evidencia empresarial reciente y suficientemente localizada para Matheu y 24 de Febrero. No se modificaron artículos ni portada."
+    },
+    {
+      "checked_at": "2026-12-21T05:43:49.637043+00:00",
+      "checked_at_local": "21/12/2026 02:43 ART",
+      "feeds_ok": 12,
+      "items_checked": 53,
+      "new_stories": 1,
+      "new_localities": [
+        "loma-verde"
+      ],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 3,
+      "discovery_localities": [
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "discovery_coverage_gaps": [
+        "Belén de Escobar",
+        "Garín",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "enlace_editorial_no_resuelto": 41,
+        "contenido_no_empresarial_en_titular_o_bajada": 5,
+        "fuera_de_ventana_temporal": 3,
+        "mencion_territorial_no_confirmada": 2
+      },
+      "errors": [
+        {
+          "locality": "Garín",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        }
+      ]
     }
   ]
 }

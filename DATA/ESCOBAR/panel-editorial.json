@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 50,
-  "source_documented_count": 50,
+  "published_count": 49,
+  "source_documented_count": 49,
   "source_missing_count": 0,
-  "consultation_recorded_count": 22,
-  "source_consulted_at_count": 22,
+  "consultation_recorded_count": 21,
+  "source_consulted_at_count": 21,
   "consultation_pending_count": 28,
   "event_date_recorded_count": 14,
-  "source_publication_date_count": 77,
-  "record_quality_complete_count": 22,
+  "source_publication_date_count": 74,
+  "record_quality_complete_count": 21,
   "record_quality_pending_count": 28,
-  "evidence_note_count": 50,
+  "evidence_note_count": 49,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -284,10 +284,6 @@
     },
     {
       "name": "Participación ciudadana y gestión pública",
-      "count": 1
-    },
-    {
-      "name": "Rectificación territorial",
       "count": 1
     },
     {
@@ -1699,46 +1695,6 @@
       "business_category": true
     },
     {
-      "path": "msu-bess-matheu-150-mw-edenor-2026.html",
-      "title": "Rectificación: el proyecto MSU BESS Matheu se emplaza en Villa Rosa, Pilar",
-      "deck": "El estudio ambiental presentado ante el Ministerio de Ambiente bonaerense identifica Villa Rosa, partido de Pilar, como localidad del emplazamiento. El predio está a 1,5 km de Matheu, pero no corresponde al Partido de Escobar.",
-      "locality": "Región",
-      "location_detail": "Villa Rosa, Pilar",
-      "category": "Rectificación territorial",
-      "published_at": "2026-12-01T23:09:00-03:00",
-      "published_label": "01/12/2026 23:09 ART",
-      "event_date": null,
-      "event_date_status": "no_identificada",
-      "source_urls": [
-        "https://msugreenenergy.com/wp-content/uploads/2026/11/3Q26-MSU-Green-Energy-S.A.-Consolidated-Financial-Statements.pdf",
-        "https://participacionpublica.ambiente.gba.gob.ar/adjunto/viewpdf/MSU-BESS-Matheu---Proponente--MSU-Green-Energy-SA.pdf",
-        "https://www.pv-magazine-latam.com/2026/06/10/en-argentina-msu-green-energy-coloca-un-bono-verde-internacional-por-400-millones-de-dolares-para-financiar-renovables/"
-      ],
-      "source_records": [
-        {
-          "url": "https://participacionpublica.ambiente.gba.gob.ar/adjunto/viewpdf/MSU-BESS-Matheu---Proponente--MSU-Green-Energy-SA.pdf",
-          "attribution": "Ministerio de Ambiente de la Provincia de Buenos Aires: “Estudio de Impacto Ambiental y Social — Proyecto MSU BESS Matheu”. Presentación fechada el 8 de abril de 2026. Fuente primaria para la localidad declarada del emplazamiento y su distancia respecto de Matheu.",
-          "publication_date": "2026-04-08"
-        },
-        {
-          "url": "https://msugreenenergy.com/wp-content/uploads/2026/11/3Q26-MSU-Green-Energy-S.A.-Consolidated-Financial-Statements.pdf",
-          "attribution": "MSU Green Energy: “Unaudited Consolidated Condensed Interim Financial Statements for the nine-month period ended September 30, 2026”. Reporte autorizado el 13 de noviembre de 2026. Fuente del acuerdo de almacenamiento con Edenor por 150 MW.",
-          "publication_date": "2026-11-13"
-        },
-        {
-          "url": "https://www.pv-magazine-latam.com/2026/06/10/en-argentina-msu-green-energy-coloca-un-bono-verde-internacional-por-400-millones-de-dolares-para-financiar-renovables/",
-          "attribution": "pv magazine Latinoamérica: “En Argentina, MSU Green Energy coloca un bono verde internacional por 400 millones de dólares para financiar renovables”. Publicación: 10 de junio de 2026. Fuente sectorial para la referencia al nodo Matheu, no para la ubicación física del predio.",
-          "publication_date": "2026-06-10"
-        }
-      ],
-      "source_count": 3,
-      "source_consulted_at": "2026-12-01T23:27:00-03:00",
-      "consultation_recorded": true,
-      "evidence_note_present": true,
-      "record_status": "consulta_y_alcance_registrados",
-      "business_category": false
-    },
-    {
       "path": "ordenanza-6560-circulacion-estacionamiento-belen-2026.html",
       "title": "Belén: el HCD sancionó cambios de circulación y estacionamiento",
       "deck": "La Ordenanza 6560/26 fija sentidos únicos para Peirano y Callao y agrega restricciones de estacionamiento en tramos de otras calles del centro. El texto faculta al Ejecutivo a colocar señalización, pero no establece una fecha de implementación.",
@@ -2254,5 +2210,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 50
+  "archive_group_match_count": 49
 }

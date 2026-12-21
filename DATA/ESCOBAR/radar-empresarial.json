@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T01:37:34.250911+00:00",
-  "generated_at_local": "02/12/2026 22:37 ART",
+  "generated_at": "2026-12-21T05:43:49.637043+00:00",
+  "generated_at_local": "21/12/2026 02:43 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -16,11 +16,11 @@
   "coverage": {
     "with_business_story": [
       "Belén de Escobar",
-      "Garín",
       "Maquinista Savio",
       "Loma Verde"
     ],
     "without_eligible_story": [
+      "Garín",
       "Ingeniero Maschwitz",
       "Matheu",
       "24 de Febrero"
@@ -67,28 +67,6 @@
       "source_count": 6,
       "source_consulted_at": "2026-12-02T07:11:00-03:00",
       "source_consulted_local": "02/12/2026 07:11 ART"
-    },
-    {
-      "locality": "Garín",
-      "locality_slug": "garin",
-      "title": "Addnice proyecta trasladar su planta industrial de Tigre a Garín en 2027",
-      "summary": "La Municipalidad anunció el proyecto el 4 de noviembre. La firma prevé instalarse en el predio que anteriormente ocupaba Rosen, pero todavía no informó inversión, dotación laboral ni fecha exacta de puesta en marcha.",
-      "category": "Economía y empresas",
-      "article_path": "addnice-planta-industrial-garin-2027.html",
-      "article_url": "noticias/addnice-planta-industrial-garin-2027.html",
-      "event_date": "2026-11-04",
-      "event_date_local": "04/11/2026",
-      "published_at": "2026-11-30T17:00:00-03:00",
-      "published_local": "30/11/2026 17:00 ART",
-      "source_urls": [
-        "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
-        "https://www.zonanortediario.com.ar/04/11/2026/grupo-addnice-trasladara-su-planta-de-tigre-a-garin-en-2027-y-ampliara-su-actividad-industrial-en-escobar/"
-      ],
-      "source_url": "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
-      "source_domain": "www.escobar.gob.ar",
-      "source_count": 2,
-      "source_consulted_at": "2026-11-30T17:00:00-03:00",
-      "source_consulted_local": "30/11/2026 17:00 ART"
     },
     {
       "locality": "Maquinista Savio",
@@ -139,6 +117,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "28aa6390da7b7dca0e55",
+      "locality": "Loma Verde",
+      "locality_slug": "loma-verde",
+      "title": "Abrió un nuevo shopping en Buenos Aires: qué marcas llegaron y cuáles se sumarán en 2027",
+      "summary": "QUO Loma Verde abrió en Escobar tras invertir u$s6 millones. Alquiló el 70% de sus locales y sumará SportClub, bowling y juegos de realidad virtual",
+      "source_name": "iprofesional.com",
+      "source_url": "https://www.iprofesional.com/negocios/471700-nuevo-shopping-en-buenos-aires-que-marcas-abrieron-y-cuales-se-sumaran",
+      "source_domain": "www.iprofesional.com",
+      "published_at": "2026-12-12T04:44:00+00:00",
+      "published_local": "12/12/2026 01:44",
+      "discovered_at": "2026-12-21T05:43:49.637043+00:00",
+      "status": "fuente_publica_accesible",
+      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    },
     {
       "id": "7c902925d68261543356",
       "locality": "Loma Verde",
