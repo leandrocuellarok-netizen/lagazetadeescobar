@@ -425,7 +425,7 @@ def build_dashboard(articles: list[dict]) -> dict:
 def parse_archive_group_map(archive_html: str) -> dict[str, str]:
     mapping: dict[str, str] = {}
     groups = re.finditer(
-        r'<section class="archive-group"><h2>([^<]+)</h2>([\s\S]*?)(?=<section class="archive-group"|</main>)',
+        r'<section class="archive-group"[^>]*>\s*<h2>([^<]+)</h2>([\s\S]*?)(?=<section class="archive-group"[^>]*>|</main>)',
         archive_html,
     )
     for group_match in groups:
