@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T16:33:33.262944+00:00",
-  "generated_at_local": "21/12/2026 13:33 ART",
+  "generated_at": "2026-12-21T23:25:54.692069+00:00",
+  "generated_at_local": "21/12/2026 20:25 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -30,12 +30,12 @@
   },
   "discovery_coverage": {
     "with_external_lead": [
+      "Garín",
       "Ingeniero Maschwitz",
       "Loma Verde"
     ],
     "without_external_lead": [
       "Belén de Escobar",
-      "Garín",
       "Maquinista Savio",
       "Matheu",
       "24 de Febrero"
@@ -129,6 +129,21 @@
       "published_at": "2026-12-12T04:44:00+00:00",
       "published_local": "12/12/2026 01:44",
       "discovered_at": "2026-12-21T05:43:49.637043+00:00",
+      "status": "fuente_publica_accesible",
+      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    },
+    {
+      "id": "cd2e70c6237dd28d623b",
+      "locality": "Garín",
+      "locality_slug": "garin",
+      "title": "Garín: controlan un incendio en una fábrica química",
+      "summary": "El fuego se desató en una planta del parque industrial de Garín. El predio afectado está ubicado sobre la Ruta 8, a la altura del peaje Tortuguitas.",
+      "source_name": "diariopopular.com.ar",
+      "source_url": "https://www.diariopopular.com.ar/general/garin-controlan-un-incendio-una-fabrica-quimica-n932523",
+      "source_domain": "www.diariopopular.com.ar",
+      "published_at": "2026-12-04T08:13:00+00:00",
+      "published_local": "04/12/2026 05:13",
+      "discovered_at": "2026-12-21T23:25:54.692069+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     },
