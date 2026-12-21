@@ -144,6 +144,16 @@ class EditorialDashboardTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "localidades inconsistentes"):
             dashboard.validate_archive_group_map(wrong_archive, [article])
 
+
+    def test_regional_correction_is_preserved_but_excluded_from_local_archive_count(self):
+        local = dashboard.parse_article_html(SAMPLE_ARTICLE, "pyme-garin.html")
+        regional = {
+            "path": "msu-bess-matheu-150-mw-edenor-2026.html",
+            "locality": "Región",
+        }
+        self.assertTrue(dashboard.is_in_archive_scope(local))
+        self.assertFalse(dashboard.is_in_archive_scope(regional))
+
     def test_business_categories_are_explicit(self):
         self.assertTrue(dashboard.is_business_category("Economía popular y comercio"))
         self.assertTrue(dashboard.is_business_category("Industria y empleo"))
