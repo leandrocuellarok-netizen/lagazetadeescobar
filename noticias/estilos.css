@@ -73,3 +73,6 @@ a:hover{color:#72502f}
  .story h1{font-size:clamp(30px,8vw,36px);line-height:1.2}
  .deck{font-size:17px;line-height:1.6}
 }
+
+/* Navegación global persistente en páginas internas */
+.site-nav{position:sticky;top:0;z-index:1000;background:var(--paper,#eee7d9);box-shadow:0 2px 5px rgba(33,29,24,.12)}
