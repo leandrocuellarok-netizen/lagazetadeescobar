@@ -1,4 +1,4 @@
-name: Actualizar radar empresarial de La Gaceta
+name: Actualizar radar empresarial de La Gazeta
 
 on:
   schedule:
