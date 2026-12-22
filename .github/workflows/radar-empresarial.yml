@@ -2,7 +2,7 @@ name: Actualizar radar empresarial de La Gazeta
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
