@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T00:44:13.318570+00:00",
-  "generated_at_local": "22/12/2026 21:44 ART",
+  "generated_at": "2026-12-23T01:44:09.323511+00:00",
+  "generated_at_local": "22/12/2026 22:44 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -189,6 +189,21 @@
       "published_at": "2026-11-24T11:39:00+00:00",
       "published_local": "24/11/2026 08:39",
       "discovered_at": "2026-12-01T20:09:20.501143+00:00",
+      "status": "fuente_publica_accesible",
+      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    },
+    {
+      "id": "1d6f1d87477cc5be9cd7",
+      "locality": "Loma Verde",
+      "locality_slug": "loma-verde",
+      "title": "Boom de inversiones: los cinco centros comerciales que se vienen en Escobar",
+      "summary": "Son proyectos que estarán en el corredor de avenida De los Lagos y en Loma Verde. Desde restaurantes y oficinas hasta gimnasios y salas de cine.",
+      "source_name": "eldiadeescobar.com.ar",
+      "source_url": "https://eldiadeescobar.com.ar/boom-de-inversiones-los-cinco-centros-comerciales-que-se-vienen-en-escobar/",
+      "source_domain": "eldiadeescobar.com.ar",
+      "published_at": "2026-11-16T11:31:00+00:00",
+      "published_local": "16/11/2026 08:31",
+      "discovered_at": "2026-12-23T01:44:09.323511+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     }
