@@ -18,6 +18,7 @@ on:
       - "territorio/**"
       - "DATA/ESCOBAR/**"
       - "index.html"
+      - "radar-empresarial/index.html"
   pull_request:
     paths:
       - ".github/workflows/radar-empresarial.yml"
@@ -31,6 +32,7 @@ on:
       - "territorio/**"
       - "DATA/ESCOBAR/**"
       - "index.html"
+      - "radar-empresarial/index.html"
 
 permissions:
   contents: read
