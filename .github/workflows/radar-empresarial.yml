@@ -54,7 +54,7 @@ jobs:
         run: python -m unittest discover -s tests -v
 
   refresh-and-publish:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     permissions:
       contents: write
