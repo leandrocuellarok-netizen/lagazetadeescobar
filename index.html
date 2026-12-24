@@ -152,7 +152,7 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
 (async function(){
- const mapEl=document.getElementById('vilanova-map'); if(!mapEl||!window.L)return;
+ const mapEl=document.getElementById('vilanova-map'); if(!mapEl)return; if(!window.L){mapEl.innerHTML='<p class="map-loading">El mapa no está disponible en este momento. Consultá el directorio por localidad.</p>'; return;}
  const map=L.map('vilanova-map').setView([-34.35,-58.75],11);
  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  let records=[],markers=[];
