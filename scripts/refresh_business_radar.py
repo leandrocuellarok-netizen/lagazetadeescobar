@@ -446,13 +446,6 @@ def render_home_section(data) -> str:
                 '<h3>Brecha de cobertura empresarial</h3>'
                 '<p>' + esc(gap_context(locality["name"])) + '</p></article>'
             )
-        if locality["name"] == "Garín":
-            cards.append(
-                '<article class="article featured-local"><div class="label">Garín · Local destacado</div>'
-                '<h3>Aroma Pizza: pizzas y empanadas en Garín</h3>'
-                '<p>Una propuesta gastronómica local para disfrutar pizzas y empanadas, con distintas promociones para aprovechar. Consultá las promociones vigentes y realizá tu pedido por WhatsApp.</p>'
-                '<p><strong>Dirección:</strong> Av. Fructuoso Díaz 630, Garín · <strong>Pedidos:</strong> <a href="https://wa.me/541134344019" target="_blank" rel="noopener noreferrer">11 3434-4019</a></p></article>'
-            )
     checked = data.get("generated_at_local", "En actualización")
     return (
         START_MARKER + '\n'
