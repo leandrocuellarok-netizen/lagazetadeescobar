@@ -417,7 +417,7 @@ def gap_context(locality_name: str) -> str:
         "Matheu": "Se identificaron Molino Matheu, Molino Mayal y Don Acero con actividad y domicilio o producción vinculados a Matheu, pero sus páginas institucionales no acreditan una novedad empresarial reciente fechada. CONECTA lista una propuesta Centro Huertas para herramientas y maquinaria de producción hortícola; no hay resultado ni ejecución acreditada. El Finde Gastronómico ya está cubierto en una nota distrital y no se duplica.",
         "24 de Febrero": "El Mercado Popular funciona los martes de 9 a 14 en Pablo Marín e Islas Malvinas, pero no identifica pymes participantes. CONECTA lista una propuesta de mejora de la zona comercial; la página dice que la votación sigue abierta, mientras que el aviso municipal del 16/09 había fijado el cierre para el 25/09. No hay nuevo plazo ni resultados, por lo que no se cuenta como noticia empresarial ni obra ejecutada."
     }
-    return contexts.get(locality_name, "No hay una ficha empresarial local reciente con fecha del hecho, fuente original y hora de consulta registradas. No se asignan noticias de alcance distrital.")
+    return contexts.get(locality_name, "")
 
 def render_home_section(data) -> str:
     coverage = data.get("coverage", {})
@@ -474,7 +474,8 @@ def render_radar_page(data) -> str:
                 '</div></article>'
             )
         else:
-            content = '<p class="editorial-note">' + esc(gap_context(locality["name"])) + '</p>'
+            gap_note = gap_context(locality["name"])
+            content = '<p class="editorial-note">' + esc(gap_note) + '</p>' if gap_note else ''
         if locality["name"] == "Garín":
             content += (
                 '<article class="archive-item featured-local"><div class="tag">Comercio destacado<br>Gastronomía</div><div>'
