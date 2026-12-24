@@ -423,7 +423,7 @@ def render_home_section(data) -> str:
     coverage = data.get("coverage", {})
     records = {record.get("locality"): record for record in data.get("published_business_records", [])}
     covered = coverage.get("with_business_story", [])
-    gaps = coverage.get("without_eligible_story", [])
+    gaps = [name for name in coverage.get("without_eligible_story", []) if name != "Garín"]
     window_days = coverage.get("window_days", MAX_AGE_DAYS)
     summary = (
         "Cobertura empresarial documentada: " + str(len(covered)) + "/7 localidades en los últimos "
@@ -477,13 +477,7 @@ def render_radar_page(data) -> str:
             gap_note = gap_context(locality["name"])
             content = '<p class="editorial-note">' + esc(gap_note) + '</p>' if gap_note else ''
         if locality["name"] == "Garín":
-            content += (
-                '<article class="archive-item featured-local"><div class="tag">Comercio destacado<br>Gastronomía</div><div>'
-                '<h3>Aroma Pizza: pizzas y empanadas en Garín</h3>'
-                '<p>Una propuesta gastronómica local para disfrutar pizzas y empanadas, con distintas promociones para aprovechar. Consultá las promociones vigentes y realizá tu pedido por WhatsApp.</p>'
-                '<p><strong>Dirección:</strong> Av. Fructuoso Díaz 630, Garín · <strong>Pedidos:</strong> <a href="https://wa.me/541134344019" target="_blank" rel="noopener noreferrer">11 3434-4019</a></p>'
-                '</div></article>'
-            )
+            continue
         sections.append('<section class="archive-group"><h2>' + esc(locality["name"]) + '</h2>' + content + '</section>')
 
     covered = coverage.get("with_business_story", [])
