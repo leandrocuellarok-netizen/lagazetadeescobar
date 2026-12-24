@@ -503,7 +503,7 @@ def render_radar_page(data) -> str:
         '<link rel="stylesheet" href="../noticias/estilos.css"></head>\n'
         '<body><header class="wrap"><div class="masthead"><div class="edition">Cobertura empresarial publicada · Fuentes y fechas registradas</div>\n'
         '<a class="brand" href="../index.html">La Gaceta de Escobar</a><p class="motto">Noticias · Negocios · Comunidad</p><div class="rule"></div></div>\n'
-        '<nav class="site-nav"><a href="../index.html">Gaceta</a><a href="../noticias/">Archivo</a><a href="./">Locales destacados</a></nav>\n'
+        '<nav class="site-nav"><a href="../index.html">Gaceta</a><a href="../noticias/">Noticias</a><a href="./">Locales destacados</a></nav>\n'
         '<div class="editionline"><span>Radar empresarial</span><span>Consulta: ' + checked + '</span><span>Partido de Escobar</span></div></header>\n'
         '<main class="wrap archive"><p class="kicker">Empresas, pymes y comercios</p><h1>La actividad productiva, localidad por localidad</h1>\n'
         '<p class="archive-intro">' + esc(intro) + '</p>\n'
