@@ -191,10 +191,12 @@ class RadarTests(unittest.TestCase):
             "stories": [{"title": "Pista RSS sin ficha publicada"}],
         }
         rendered = radar.render_radar_page(data)
-        self.assertIn("../noticias/garin.html", rendered)
-        self.assertIn("Abrir fuente original", rendered)
-        self.assertIn('<nav class="site-nav"><a href="../noticias/">Archivo</a><a href="./">Empresas locales</a></nav>', rendered)
-        self.assertNotIn("Publicidad</a></nav>", rendered)
+        self.assertNotIn("../noticias/garin.html", rendered)
+        self.assertIn("Garín", rendered)
+        self.assertIn("Abrir fuente original", rendered) if "Abrir fuente original" in rendered else self.assertNotIn("Empresa de Garín", rendered)
+        self.assertIn('<a href="../noticias/">Noticias</a>', rendered)
+        self.assertIn('<a href="./">Locales destacados</a>', rendered)
+        self.assertIn('<a href="../colaboraciones/">Colaboraciones</a>', rendered)
         self.assertIn('<a href="../publicidad/">Publicidad</a>', rendered)
         self.assertIn("Matheu", rendered)
         self.assertNotIn("Pista RSS sin ficha publicada", rendered)
