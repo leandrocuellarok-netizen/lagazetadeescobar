@@ -446,6 +446,13 @@ def render_home_section(data) -> str:
                 '<h3>Brecha de cobertura empresarial</h3>'
                 '<p>' + esc(gap_context(locality["name"])) + '</p></article>'
             )
+        if locality["name"] == "Garín":
+            cards.append(
+                '<article class="article featured-local"><div class="label">Garín · Local destacado</div>'
+                '<h3>Aroma Pizza: pizzas y empanadas en Garín</h3>'
+                '<p>Una propuesta gastronómica local para disfrutar pizzas y empanadas, con distintas promociones para aprovechar. Consultá las promociones vigentes y realizá tu pedido por WhatsApp.</p>'
+                '<p><strong>Dirección:</strong> Av. Fructuoso Díaz 630, Garín · <strong>Pedidos:</strong> <a href="https://wa.me/541134344019" target="_blank" rel="noopener noreferrer">11 3434-4019</a></p></article>'
+            )
     checked = data.get("generated_at_local", "En actualización")
     return (
         START_MARKER + '\n'
@@ -475,6 +482,14 @@ def render_radar_page(data) -> str:
             )
         else:
             content = '<p class="editorial-note">' + esc(gap_context(locality["name"])) + '</p>'
+        if locality["name"] == "Garín":
+            content += (
+                '<article class="archive-item featured-local"><div class="tag">Comercio destacado<br>Gastronomía</div><div>'
+                '<h3>Aroma Pizza: pizzas y empanadas en Garín</h3>'
+                '<p>Una propuesta gastronómica local para disfrutar pizzas y empanadas, con distintas promociones para aprovechar. Consultá las promociones vigentes y realizá tu pedido por WhatsApp.</p>'
+                '<p><strong>Dirección:</strong> Av. Fructuoso Díaz 630, Garín · <strong>Pedidos:</strong> <a href="https://wa.me/541134344019" target="_blank" rel="noopener noreferrer">11 3434-4019</a></p>'
+                '</div></article>'
+            )
         sections.append('<section class="archive-group"><h2>' + esc(locality["name"]) + '</h2>' + content + '</section>')
 
     covered = coverage.get("with_business_story", [])
@@ -494,7 +509,7 @@ def render_radar_page(data) -> str:
         '<link rel="stylesheet" href="../noticias/estilos.css"></head>\n'
         '<body><header class="wrap"><div class="masthead"><div class="edition">Cobertura empresarial publicada · Fuentes y fechas registradas</div>\n'
         '<a class="brand" href="../index.html">La Gaceta de Escobar</a><p class="motto">Noticias · Negocios · Comunidad</p><div class="rule"></div></div>\n'
-        '<nav class="site-nav"><a href="../noticias/">Archivo</a><a href="./">Empresas locales</a></nav>\n'
+        '<nav class="site-nav"><a href="../noticias/">Archivo</a><a href="./">Locales destacados</a></nav>\n'
         '<div class="editionline"><span>Radar empresarial</span><span>Consulta: ' + checked + '</span><span>Partido de Escobar</span></div></header>\n'
         '<main class="wrap archive"><p class="kicker">Empresas, pymes y comercios</p><h1>La actividad productiva, localidad por localidad</h1>\n'
         '<p class="archive-intro">' + esc(intro) + '</p>\n'
