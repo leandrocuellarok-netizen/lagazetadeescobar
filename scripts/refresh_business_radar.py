@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Actualiza el radar empresarial de La Gazeta desde publicaciones públicas de la web.
+"""Actualiza el radar empresarial de La Gaceta desde publicaciones públicas de la web.
 
 No usa ChatGPT, modelos generativos ni claves API. Descubre candidatos mediante Google
 News RSS, abre la página original, comprueba metadatos y localidad, y publica fichas
@@ -484,24 +484,24 @@ def render_radar_page(data) -> str:
     intro = (
         "Cobertura empresarial documentada: " + str(len(covered)) + "/7 localidades en los últimos "
         + str(window_days) + " días. Brechas: " + (", ".join(gaps) if gaps else "ninguna") + ". "
-        "La página reúne fichas individuales publicadas por La Gazeta con localidad explícita, fecha del hecho, fuentes enlazadas y hora de consulta. "
+        "La página reúne fichas individuales publicadas por La Gaceta con localidad explícita, fecha del hecho, fuentes enlazadas y hora de consulta. "
         "Las detecciones RSS son pistas de investigación y no se contabilizan como cobertura."
     )
     return (
         '<!doctype html>\n<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
-        '<title>Radar empresarial por localidad | La Gazeta de Escobar</title>\n'
-        '<meta name="description" content="Cobertura empresarial publicada por La Gazeta, con fuentes y control de consulta para las siete localidades de Escobar.">\n'
+        '<title>Radar empresarial por localidad | La Gaceta de Escobar</title>\n'
+        '<meta name="description" content="Cobertura empresarial publicada por La Gaceta, con fuentes y control de consulta para las siete localidades de Escobar.">\n'
         '<link rel="stylesheet" href="../noticias/estilos.css"></head>\n'
         '<body><header class="wrap"><div class="masthead"><div class="edition">Cobertura empresarial publicada · Fuentes y fechas registradas</div>\n'
-        '<a class="brand" href="../index.html">La Gazeta de Escobar</a><p class="motto">Noticias · Negocios · Comunidad</p><div class="rule"></div></div>\n'
-        '<nav class="site-nav"><a href="../noticias/">Archivo</a><a href="./">Empresas locales</a><a href="../publicidad/">Publicidad</a></nav>\n'
+        '<a class="brand" href="../index.html">La Gaceta de Escobar</a><p class="motto">Noticias · Negocios · Comunidad</p><div class="rule"></div></div>\n'
+        '<nav class="site-nav"><a href="../noticias/">Archivo</a><a href="./">Empresas locales</a></nav>\n'
         '<div class="editionline"><span>Radar empresarial</span><span>Consulta: ' + checked + '</span><span>Partido de Escobar</span></div></header>\n'
         '<main class="wrap archive"><p class="kicker">Empresas, pymes y comercios</p><h1>La actividad productiva, localidad por localidad</h1>\n'
         '<p class="archive-intro">' + esc(intro) + '</p>\n'
         + ''.join(sections) +
         '<p class="editorial-note">La cobertura se calcula desde páginas individuales publicadas en noticias/. Cada ficha contabilizada debe incluir fecha del hecho, categoría empresarial, localidad explícita, fuente enlazada, hora de consulta y nota de alcance. Una fuente consultada acredita trazabilidad, no verificación independiente. Las notas distritales no se asignan a una localidad.</p>\n'
         '<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ESCOBAR/radar-empresarial.json">Consultar datos y trazabilidad</a> · <a href="../DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></div></main>\n'
-        '<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gazeta de Escobar</a><p>Información empresarial local con atribución y límites de evidencia.</p></div></footer></body></html>'
+        '<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Escobar</a><p>Información empresarial local con atribución y límites de evidencia.</p><p><a href="../publicidad/">Publicidad</a></p></div></footer></body></html>'
     )
 
 
