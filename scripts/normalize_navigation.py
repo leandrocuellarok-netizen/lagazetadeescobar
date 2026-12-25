@@ -5,7 +5,7 @@ import os
 ROOT = Path(__file__).resolve().parents[1]
 MENU = [
     ("Gaceta", "index.html"),
-    ("Actualidad automática", "actualidad-automatica/"),
+    ("ACTUALIDAD", "actualidad-automatica/"),
     ("Locales destacados", "radar-empresarial/"),
     ("Colaboraciones", "colaboraciones/"),
 ]
