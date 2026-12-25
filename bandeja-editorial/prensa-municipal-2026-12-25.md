@@ -82,6 +82,140 @@ Criterio: material recibido por correo. Esta cola no publica noticias ni modific
 - Ficha de investigación: conseguir resolución judicial completa, carátula, fecha y alcance; pedir versión a vecinos demandantes; revisar ordenanza 6552/26 sobre tránsito pesado y separar el proyecto actual del eventual puente.
 - Estado editorial: prioridad alta, requiere expediente y contraste de partes.
 
+
+## 8. Viaje de chicos de La Casita de Mario
+- Correo: UID 744.
+- Recibido: 21/12/2026 12:57 ART.
+- Asunto: Los chicos y chicas de La Casita de Mario se irán de vacaciones a Mar del Plata.
+- Localidad: Partido de Escobar; hogar municipal, sede a confirmar.
+- Síntesis atribuida: 22 chicos y chicas residentes realizarían cinco días de vacaciones en Mar del Plata; se anunció además transporte exclusivo para traslados cotidianos.
+- Fuente: gacetilla municipal.
+- Enlace externo contrastado: https://eldiariodeescobar.com.ar/article/los-22-chicos-de-la-casita-de-mario-viajaran-a-mar-del-plata-gracias-al-trabajo-de-su-cooperadora
+- Ficha de investigación: confirmar fechas efectivas, condiciones de cuidado, consentimiento y protección de identidad de niños y adolescentes; consultar a la cooperadora y al hogar; no publicar rostros ni datos identificatorios.
+- Estado: prioridad media, enfoque de derechos de infancia.
+
+## 9. Teatro Seminari declarado patrimonio provincial
+- Correo: UID 730.
+- Recibido: 18/12/2026 11:01 ART.
+- Asunto: El Teatro Seminari - Cine Italia fue declarado patrimonio histórico y cultural de la Provincia.
+- Localidad: Belén de Escobar.
+- Síntesis atribuida: aprobación legislativa provincial de la declaración patrimonial del Teatro Seminari - Cine Italia; el correo atribuye la iniciativa al diputado Leo Moreno.
+- Fuente: gacetilla municipal.
+- Enlaces externos contrastados: https://www.smnoticias.com/noticias/293335 ; https://eldiadeescobar.com.ar/el-senado-provincial-declaro-patrimonio-historico-y-cultural-al-teatro-seminari/
+- Ficha de investigación: localizar texto definitivo de la ley y número de norma; confirmar alcance de protección y autoridad de aplicación; consultar antecedentes de conservación y futuras intervenciones.
+- Estado: prioridad alta, patrimonio e instituciones.
+
+## 10. Procedimiento antidrogas en Villa Angélica
+- Correo: UID 725.
+- Recibido: 17/12/2026 14:15 ART.
+- Asunto: Golpe al narcomenudeo en Garín: secuestran 402 dosis y detienen a cinco personas.
+- Localidad: Garín, barrio Villa Angélica.
+- Síntesis atribuida: cinco hombres detenidos; secuestro de 402 envoltorios de cocaína y otros elementos. El correo menciona una persona con pedido de captura activo.
+- Fuente: gacetilla municipal.
+- Enlace externo independiente: pendiente de validación; no se agrega URL.
+- Ficha de investigación: confirmar actuaciones judiciales, situación procesal de cada persona y destino de los elementos secuestrados; no reproducir identificaciones ni presentar imputaciones como condenas.
+- Estado: prioridad alta, pendiente de expediente y contraste independiente.
+
+## 11. Agenda cultural y Peatonales Navideñas
+- Correo: UID 724.
+- Recibido: 17/12/2026 13:12 ART.
+- Asunto: Finde en Escobar: Peatonales Navideñas, JuveActiva y La Noche del Milagro son los eventos destacados.
+- Localidades: Garín, Belén de Escobar, Ingeniero Maschwitz, Matheu, Loma Verde y Maquinista Savio.
+- Síntesis atribuida: agenda de actividades navideñas, ferias, música, propuestas juveniles y pesebre. Las fechas anunciadas ya transcurrieron al corte de esta cola.
+- Fuente: gacetilla municipal.
+- Enlace externo independiente: pendiente de validación.
+- Ficha de investigación: archivo de agenda; para balance posterior solicitar datos de participación, cortes de calle, feriantes y organizadores. No presentar la convocatoria pasada como evento futuro.
+- Estado: archivo, no actualidad.
+
+## 12. Reconocimiento a fuerzas de seguridad y anuncio de fiscales
+- Correo: UID 714.
+- Recibido: 16/12/2026 14:57 ART.
+- Asunto: Escobar reconoció a las fuerzas de seguridad en el 205° aniversario de la Policía Bonaerense.
+- Localidad: Garín, Microestadio; alcance distrital.
+- Síntesis atribuida: acto de reconocimiento a personal provincial y municipal; el intendente anunció la designación de seis fiscales para el distrito.
+- Fuente: gacetilla municipal.
+- Enlace externo independiente: pendiente de validación.
+- Ficha de investigación: confirmar el acto, nómina y funciones de los fiscales, resolución de designación, fecha de asunción y competencia territorial con Ministerio Público Fiscal. No presentar el anuncio como designación ya efectiva sin respaldo.
+- Estado: prioridad media-alta, seguimiento institucional.
+
+## 13. Peatonales Navideñas del 19 y 20 de diciembre
+- Correo: UID 711.
+- Recibido: 16/12/2026 13:57 ART.
+- Asunto: Este fin de semana llegan las Peatonales Navideñas al partido de Escobar.
+- Localidades: Garín, Matheu, Loma Verde, Maquinista Savio, Belén de Escobar e Ingeniero Maschwitz.
+- Síntesis atribuida: agenda de ferias, DJs, artistas y actividades para familias, prevista para el 19 y 20 de diciembre.
+- Fuente: gacetilla municipal.
+- Enlace externo independiente: pendiente de validación.
+- Ficha de investigación: convocatoria vencida; solo considerar para balance de actividad o impacto comercial con datos posteriores.
+- Estado: archivo.
+
+## 14. Patrulla Ambiental y presunto arrojo ilegal de residuos
+- Correo: UID 710.
+- Recibido: 16/12/2026 13:26 ART.
+- Asunto: Garín: la Patrulla Ambiental detectó a dos personas generando un microbasural y terminaron detenidas.
+- Localidad: Garín, zona de Isla Picton y Tierra del Fuego.
+- Síntesis atribuida: intervención de la Patrulla Ambiental tras aviso vecinal; dos personas demoradas y actuaciones por presunta infracción al Código de Faltas provincial.
+- Fuente: gacetilla municipal.
+- Enlace externo independiente: pendiente de validación.
+- Ficha de investigación: confirmar acta, intervención del Juzgado de Paz, naturaleza de la infracción y estado de las actuaciones; distinguir demora, detención y sanción; consultar a vecinos y área ambiental.
+- Estado: prioridad media, pendiente de expediente.
+
+## 15. Suspensión temporal del estacionamiento medido
+- Correo: UID 705.
+- Recibido: 15/12/2026 16:21 ART.
+- Asunto: Por las Fiestas, desde el 15 de diciembre no regirá el estacionamiento medido.
+- Localidad: Belén de Escobar; alcance del sistema de estacionamiento del distrito.
+- Síntesis atribuida: suspensión del cobro hasta el 8/01/2027 inclusive y reanudación anunciada para el 11/01; habilitación temporal de estacionamiento en Hipólito Yrigoyen en determinadas franjas.
+- Fuente: gacetilla municipal.
+- Enlace externo contrastado: https://www.redaccionnorte.com.ar/navidad-y-ano-nuevo-en-zona-norte-servicios-municipales-estacionamiento-y-telefonos-utiles/
+- Ficha de investigación: verificar señalización en calle, resolución administrativa, límites del corredor y fecha efectiva de reanudación; actualizar la nota al terminar la suspensión.
+- Estado: prioridad media, servicio temporal vigente al corte.
+
+## 16. Recolección de ramas en Garín
+- Correo: UID 703.
+- Recibido: 15/12/2026 13:14 ART.
+- Asunto: Recolección de ramas: cronograma semanal en Garín.
+- Localidad: Garín, barrios Cabot, Amad, San Javier, Los Tilos y El Triángulo.
+- Síntesis atribuida: depósito habilitado del 15 al 20 de diciembre y retiro previsto del 21 al 23 de diciembre.
+- Fuente: gacetilla municipal.
+- Enlace oficial de consulta: https://www.escobar.gob.ar/ramas/
+- Ficha de investigación: período vencido; consultar si hubo reprogramación climática y conservar solo como antecedente de servicio.
+- Estado: archivo.
+
+## 17. Recordatorio sobre pirotecnia sonora
+- Correo: UID 698.
+- Recibido: 15/12/2026 11:31 ART.
+- Asunto: Escobar libre de pirotecnia sonora: qué está prohibido y dónde denunciar.
+- Localidad: Partido de Escobar, alcance distrital.
+- Síntesis atribuida: recordatorio de la Ordenanza 5826/20, prohibición de pirotecnia sonora y canal de denuncias por Ojos y Oídos en Alerta.
+- Fuente: gacetilla municipal.
+- Enlaces externos contrastados: https://www.infoban.com.ar/15/12/2026/escobar-sigue-libre-de-pirotecnia-sonora/ ; https://www.smnoticias.com/noticias/293092
+- Ficha de investigación: obtener texto oficial vigente de la ordenanza y régimen de sanciones; precisar diferencias entre pirotecnia sonora y luminosa; verificar canales de denuncia activos.
+- Estado: prioridad media, servicio y convivencia.
+
+## 18. Implementación de la Universidad Nacional del Delta en el PES
+- Correo: UID 693.
+- Recibido: 14/12/2026 16:06 ART.
+- Asunto: Más oferta universitaria: la UNDelta tendrá sede en Escobar.
+- Localidad: Belén de Escobar, Polo de Educación Superior.
+- Síntesis atribuida: reunión de articulación entre autoridades municipales y de UNDelta; presentación pública prevista para el 29/12 y oferta académica proyectada desde 2027.
+- Fuente: gacetilla municipal.
+- Enlace externo contrastado y complementario: https://www.smnoticias.com/noticias/293730
+- Ficha de investigación: tratar junto con UID 755 como una misma línea informativa; no duplicar; consultar oferta formal, carreras, requisitos, inscripciones y acto institucional.
+- Estado: prioridad alta, consolidar con UID 755.
+
+## 19. Entrega de netbooks y ventiladores a escuelas
+- Correo: UID 691.
+- Recibido: 14/12/2026 13:12 ART.
+- Asunto: Entrega de computadoras y ventiladores a escuelas públicas del distrito.
+- Localidad: Partido de Escobar; instituciones educativas del distrito.
+- Síntesis atribuida: 22 netbooks de Conectar Igualdad Bonaerense entregadas a estudiantes de tres instituciones y 110 ventiladores municipales distribuidos en 34 escuelas.
+- Fuente: gacetilla municipal.
+- Enlaces externos contrastados: https://www.infoban.com.ar/14/12/2026/el-municipio-entrego-computadoras-y-ventiladores-a-escuelas-publicas-de-escobar/ ; https://www.zonanortediario.com.ar/14/12/2026/escobar-entrego-computadoras-y-ventiladores-a-escuelas-publicas-del-distrito/
+- Ficha de investigación: confirmar listado de instituciones, criterios de asignación, inventario y distribución efectiva; solicitar al Consejo Escolar información sobre necesidades pendientes.
+- Estado: prioridad media, educación y equipamiento.
+
+
 ## Reglas para la mesa
 1. No publicar estas fichas automáticamente ni modificar notas existentes sin autorización expresa.
 2. Los correos acreditan qué comunicó el Municipio, no la veracidad independiente de cada afirmación.
