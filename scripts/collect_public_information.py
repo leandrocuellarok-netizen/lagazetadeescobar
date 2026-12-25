@@ -163,11 +163,24 @@ def render_public_page(stories, now):
             + '<p>' + description + '</p><p class="source">Fuente: <a href="' + url
             + '" target="_blank" rel="noopener noreferrer">' + source + '</a></p></article>'
         )
-    content = "\\n".join(cards) or "<p>No se encontraron publicaciones recientes en las fuentes consultadas.</p>"
+    featured = [
+        ("dengue-escobar-operativo-verano-2026-2027.html", "Escobar despliega 70 trabajadores y 12 vehículos para reforzar la prevención del dengue", "Salud pública · Operativo de verano"),
+        ("escobar-licitaciones-viales-32085-millones-2027.html", "Escobar licita obras viales por más de $32.000 millones", "Infraestructura · Licitaciones 2027"),
+        ("escobar-prevencion-riesgo-hidrico-arroyos-2026.html", "Obras hidráulicas y prevención ante lluvias intensas y crecidas", "Ambiente · Riesgo hídrico"),
+        ("escobar-cooperadoras-escolares-inversion-2027.html", "Las 105 cooperadoras escolares recibieron subsidios y habrá $160 millones en 2027", "Educación · Presupuesto"),
+    ]
+    featured_cards = [
+        '<article class="story featured"><p class="meta">NOTA ESPECIAL · ' + html.escape(category) + '</p>'
+        + '<h2><a href="' + html.escape(slug, quote=True) + '">' + html.escape(title) + '</a></h2>'
+        + '<p>Informe ampliado con datos atribuidos y fuentes consultadas.</p></article>'
+        for slug, title, category in featured
+    ]
+    content = '<section class="featured-section"><h2>Informes especiales</h2>' + "".join(featured_cards) + '</section>'
+    content += '<section class="latest-section"><h2>Últimas publicaciones públicas</h2>' + ("".join(cards) or "<p>No se encontraron publicaciones recientes en las fuentes consultadas.</p>") + '</section>'
     generated = now.strftime("%d/%m/%Y %H:%M")
     document = """<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Actualidad automática · La Gaceta de Escobar</title>
+<title>Actualidad · La Gaceta de Escobar</title>
 <meta name="description" content="Titulares y referencias públicas recientes sobre el Partido de Escobar.">
 <style>
 :root{--paper:#eee7d9;--ink:#211d18;--muted:#71695e;--line:#8b8173;--red:#762d28}
@@ -181,9 +194,9 @@ a{color:inherit}a:hover{color:var(--red)}.meta,.source{font:12px Arial,sans-seri
 footer{border-top:3px double var(--ink);padding:20px 0;margin-top:35px;font:12px Arial,sans-serif;color:var(--muted)}
 </style></head><body><div class="wrap">
 <header><a class="brand" href="../">La Gaceta de Escobar</a></header>
-<nav><a href="../">Portada</a><a href="../noticias/">Noticias</a><a href="../radar-empresarial/">Locales destacados</a></nav>
-<main><h1>Actualidad automática</h1>
-<p class="notice">Esta sección incorpora automáticamente titulares y descripciones disponibles públicamente, sin revisión ni verificación editorial previa. Cada elemento enlaza a su fuente original. La publicación de un enlace no implica que La Gaceta haya comprobado independientemente su contenido. Consultá la fuente antes de tomar decisiones o difundir la información.</p>
+<nav><a href="../">Gaceta</a><a href="./">ACTUALIDAD</a><a href="../radar-empresarial/">Locales destacados</a><a href="../colaboraciones/">Colaboraciones</a></nav>
+<main><h1>ACTUALIDAD</h1>
+<p class="notice">Esta sección reúne informes especiales de La Gaceta y referencias de información pública reciente. Los informes identifican sus fuentes y distinguen los datos documentados de los aspectos que requieren seguimiento. Los titulares automáticos enlazan a su publicación original y no implican verificación independiente.</p>
 <p class="updated">Actualizado automáticamente: GENERATED · Hora argentina · Ventana: últimas WINDOW horas</p>
 CONTENT
 </main><footer>La Gaceta de Escobar · Recopilación automática de información pública. Los derechos de cada publicación pertenecen a sus respectivos medios.</footer>
