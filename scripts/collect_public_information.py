@@ -189,7 +189,7 @@ def render_public_page(stories, now):
 .brand{font:34px Georgia,serif}nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line);font:600 13px Arial,sans-serif;text-transform:uppercase}
 h1{font-size:34px;margin:26px 0 8px}.notice{background:#e2d8c8;border-left:4px solid var(--red);padding:12px 15px;font-size:13px;color:#51493f}
 .updated{font:12px Arial,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:18px 0}
-.story{padding:18px 0;border-top:1px solid var(--line)}.story h2{font-size:23px;line-height:1.25;margin:6px 0}
+.story{padding:18px 0;border-top:1px solid var(--line)}.story h2{font-size:23px;line-height:1.25;margin:6px 0}.featured-section,.latest-section{margin-top:28px}.featured-section>h2,.latest-section>h2{font-size:24px;border-bottom:2px solid var(--ink);padding-bottom:8px}.featured{background:#e7dece;padding:16px;margin:12px 0;border-top:2px solid var(--red)}
 a{color:inherit}a:hover{color:var(--red)}.meta,.source{font:12px Arial,sans-serif;color:var(--muted)}.source a{color:var(--red)}
 footer{border-top:3px double var(--ink);padding:20px 0;margin-top:35px;font:12px Arial,sans-serif;color:var(--muted)}
 </style></head><body><div class="wrap">
@@ -199,7 +199,7 @@ footer{border-top:3px double var(--ink);padding:20px 0;margin-top:35px;font:12px
 <p class="notice">Esta sección reúne informes especiales de La Gaceta y referencias de información pública reciente. Los informes identifican sus fuentes y distinguen los datos documentados de los aspectos que requieren seguimiento. Los titulares automáticos enlazan a su publicación original y no implican verificación independiente.</p>
 <p class="updated">Actualizado automáticamente: GENERATED · Hora argentina · Ventana: últimas WINDOW horas</p>
 CONTENT
-</main><footer>La Gaceta de Escobar · Recopilación automática de información pública. Los derechos de cada publicación pertenecen a sus respectivos medios.</footer>
+</main><footer>La Gaceta de Escobar · Recopilación automática de información pública. Los derechos de cada publicación pertenecen a sus respectivos medios.<p><a href="../noticias/">Repositorio</a></p></footer>
 </div></body></html>"""
     document = document.replace("GENERATED", generated).replace("WINDOW", str(MAX_AGE_HOURS)).replace("CONTENT", content)
     PUBLIC_PAGE.write_text(document, encoding="utf-8")
