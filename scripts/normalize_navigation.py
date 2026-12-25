@@ -21,14 +21,14 @@ for page in ROOT.rglob("*.html"):
         for label, target in MENU
     )
     content = page.read_text(encoding="utf-8")
-    nav_pattern = re.compile(r'<nav\\b[^>]*>.*?</nav>', re.I | re.S)
+    nav_pattern = re.compile(r'<nav\b[^>]*>.*?</nav>', re.I | re.S)
     match = nav_pattern.search(content)
     if match:
-        opening = re.match(r'<nav\\b[^>]*>', match.group(0), re.I).group(0)
+        opening = re.match(r'<nav\b[^>]*>', match.group(0), re.I).group(0)
         content = content[:match.start()] + opening + nav_links + "</nav>" + content[match.end():]
 
     repo_href = os.path.relpath(ROOT / "noticias" / "index.html", page.parent).replace(os.sep, "/")
-    footer_pattern = re.compile(r'<footer\\b[^>]*>.*?</footer>', re.I | re.S)
+    footer_pattern = re.compile(r'<footer\b[^>]*>.*?</footer>', re.I | re.S)
     footer = footer_pattern.search(content)
     if footer and "Repositorio" not in footer.group(0):
         replacement = footer.group(0).replace(
