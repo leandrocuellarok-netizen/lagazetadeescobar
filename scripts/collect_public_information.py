@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
-"""Recolecta titulares y datos públicos recientes sobre el Partido de Escobar.
-
-La salida es una bandeja de investigación: no publica noticias en el sitio ni copia
-artículos completos. Cada candidato conserva medio, fecha y enlace de la fuente.
+"""Recolecta y publica automáticamente titulares y datos públicos recientes de Escobar.
+Publica fichas breves atribuidas con fecha y enlace; no verifica independientemente los hechos.
 """
 from __future__ import annotations
 
@@ -20,6 +18,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "DATA" / "ESCOBAR"
 QUEUE_DIR = ROOT / "bandeja-editorial"
+PUBLIC_PAGE = ROOT / "actualidad-automatica" / "index.html"
 TZ = ZoneInfo("America/Argentina/Buenos_Aires")
 USER_AGENT = "LaGacetaEscobar-InformacionPublica/1.0"
 MAX_AGE_HOURS = 96
@@ -141,10 +140,57 @@ def collect(now: dt.datetime):
                 "url": url,
                 "published_at": published.astimezone(TZ).isoformat(),
                 "locality": classify_locality(title + " " + description),
-                "review_status": "pendiente_de_revision",
+                "review_status": "publicada_automaticamente_sin_verificacion_independiente",
             })
     stories.sort(key=lambda row: row["published_at"], reverse=True)
     return stories[:MAX_ITEMS], failures
+
+
+
+def render_public_page(stories, now):
+    PUBLIC_PAGE.parent.mkdir(parents=True, exist_ok=True)
+    cards = []
+    for row in stories:
+        title = html.escape(row["title"])
+        description = html.escape(row["description"] or "La fuente no publicó una descripción adicional.")
+        source = html.escape(row["source"])
+        locality = html.escape(row["locality"])
+        url = html.escape(row["url"], quote=True)
+        published = html.escape(row["published_at"])
+        cards.append(
+            '<article class="story"><p class="meta">' + locality + ' · ' + published + '</p>'
+            + '<h2><a href="' + url + '" target="_blank" rel="noopener noreferrer">' + title + '</a></h2>'
+            + '<p>' + description + '</p><p class="source">Fuente: <a href="' + url
+            + '" target="_blank" rel="noopener noreferrer">' + source + '</a></p></article>'
+        )
+    content = "\\n".join(cards) or "<p>No se encontraron publicaciones recientes en las fuentes consultadas.</p>"
+    generated = now.strftime("%d/%m/%Y %H:%M")
+    document = """<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Actualidad automática · La Gaceta de Escobar</title>
+<meta name="description" content="Titulares y referencias públicas recientes sobre el Partido de Escobar.">
+<style>
+:root{--paper:#eee7d9;--ink:#211d18;--muted:#71695e;--line:#8b8173;--red:#762d28}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Georgia,serif}
+.wrap{width:min(920px,calc(100% - 32px));margin:auto}header{padding:22px 0 14px;border-bottom:3px double var(--ink)}
+.brand{font:34px Georgia,serif}nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line);font:600 13px Arial,sans-serif;text-transform:uppercase}
+h1{font-size:34px;margin:26px 0 8px}.notice{background:#e2d8c8;border-left:4px solid var(--red);padding:12px 15px;font-size:13px;color:#51493f}
+.updated{font:12px Arial,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:18px 0}
+.story{padding:18px 0;border-top:1px solid var(--line)}.story h2{font-size:23px;line-height:1.25;margin:6px 0}
+a{color:inherit}a:hover{color:var(--red)}.meta,.source{font:12px Arial,sans-serif;color:var(--muted)}.source a{color:var(--red)}
+footer{border-top:3px double var(--ink);padding:20px 0;margin-top:35px;font:12px Arial,sans-serif;color:var(--muted)}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="../">La Gaceta de Escobar</a></header>
+<nav><a href="../">Portada</a><a href="../noticias/">Noticias</a><a href="../radar-empresarial/">Locales destacados</a></nav>
+<main><h1>Actualidad automática</h1>
+<p class="notice">Esta sección incorpora automáticamente titulares y descripciones disponibles públicamente, sin revisión ni verificación editorial previa. Cada elemento enlaza a su fuente original. La publicación de un enlace no implica que La Gaceta haya comprobado independientemente su contenido. Consultá la fuente antes de tomar decisiones o difundir la información.</p>
+<p class="updated">Actualizado automáticamente: GENERATED · Hora argentina · Ventana: últimas WINDOW horas</p>
+CONTENT
+</main><footer>La Gaceta de Escobar · Recopilación automática de información pública. Los derechos de cada publicación pertenecen a sus respectivos medios.</footer>
+</div></body></html>"""
+    document = document.replace("GENERATED", generated).replace("WINDOW", str(MAX_AGE_HOURS)).replace("CONTENT", content)
+    PUBLIC_PAGE.write_text(document, encoding="utf-8")
+
 
 
 def main():
@@ -160,8 +206,9 @@ def main():
         "total": len(stories),
         "items": stories,
         "feed_failures": failures,
-        "editorial_policy": "Borradores de investigación; no publicar sin verificación y revisión humana.",
+        "editorial_policy": "Publicación automática de titulares y descripciones públicas sin verificación editorial previa; cada elemento enlaza a su fuente original.",
     }
+    render_public_page(stories, now)
     (DATA_DIR / "actualidad-publica.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
@@ -172,7 +219,7 @@ def main():
         f"Generada automáticamente: {now.strftime('%H:%M')} (Argentina).",
         f"Elementos detectados: {len(stories)}. Ventana: últimas {MAX_AGE_HOURS} horas.",
         "",
-        "> Material de investigación. No constituye una noticia verificada ni se publica automáticamente.",
+        "> Material publicado automáticamente sin verificación editorial previa. Consultar siempre la fuente original.",
         "",
     ]
     if not stories:
@@ -185,7 +232,7 @@ def main():
             f"- Localidad: {row['locality']}",
             f"- Enlace: {row['url']}",
             f"- Descripción pública: {row['description'] or 'Sin descripción disponible.'}",
-            "- Estado: pendiente de verificación y revisión editorial.",
+            "- Estado: publicado automáticamente; sin verificación independiente.",
             "",
         ]
     if failures:
@@ -195,7 +242,7 @@ def main():
     (QUEUE_DIR / f"actualidad-publica-{day}.md").write_text(
         "\n".join(lines), encoding="utf-8"
     )
-    print(f"Elementos incorporados a GitHub: {len(stories)}; fallos de consulta: {len(failures)}")
+    print(f"Elementos publicados en la web y GitHub: {len(stories)}; fallos de consulta: {len(failures)}")
 
 
 if __name__ == "__main__":
