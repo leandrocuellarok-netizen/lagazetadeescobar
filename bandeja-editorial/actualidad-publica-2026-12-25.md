@@ -1,8 +1,8 @@
 # Bandeja de información pública - 25/12/2026
 
-Generada automáticamente: 20:22 (Argentina).
+Generada automáticamente: 20:23 (Argentina).
 Elementos detectados: 0. Ventana: últimas 96 horas.
 
-> Material de investigación. No constituye una noticia verificada ni se publica automáticamente.
+> Material publicado automáticamente sin verificación editorial previa. Consultar siempre la fuente original.
 
 No se detectaron elementos nuevos que superen los filtros.
