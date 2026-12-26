@@ -56,6 +56,11 @@ class BusinessCoverageReportTests(unittest.TestCase):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, html)
 
+    def test_canonical_uses_current_github_pages_repository_path(self):
+        html = PAGE.read_text(encoding="utf-8")
+        self.assertIn('href="https://leandrocuellarok-netizen.github.io/lagazetadeescobar/territorio/cobertura-empresarial.html"', html)
+        self.assertNotIn("/eldiarioescobarense/", html)
+
     def test_homepage_links_to_report(self):
         home = HOME.read_text(encoding="utf-8")
         self.assertIn('href="territorio/cobertura-empresarial.html"', home)
