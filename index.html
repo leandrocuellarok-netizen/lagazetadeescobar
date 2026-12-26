@@ -68,7 +68,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 
 
 #destacadas-mes{border-top:0;padding-top:8px}.monthly-highlights .article{background:rgba(255,255,255,.12);padding:12px;border:1px solid var(--line)}
-.map-intro{max-width:850px;font-size:14px;color:#51493f}.map-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:13px 0;font:12px 'Oswald',sans-serif;text-transform:uppercase}.map-toolbar select{background:var(--paper2);border:1px solid var(--line);padding:8px 10px;color:var(--ink);font:13px 'Libre Baskerville',serif}.map-toolbar label{font-weight:700}.map-loading{padding:20px;text-align:center;color:var(--muted)}#vilanova-map{height:470px;border:1px solid var(--ink);background:#e4ddce;z-index:1}.map-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:11px 'Oswald',sans-serif;color:var(--muted);padding:8px 0}.map-note{font-size:11px;color:var(--muted);max-width:900px}.leaflet-popup-content{font:13px/1.5 'Libre Baskerville',serif}.leaflet-popup-content a{color:var(--red);text-decoration:underline}
+.map-intro{max-width:850px;font-size:14px;color:#51493f}.map-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:13px 0;font:12px 'Oswald',sans-serif;text-transform:uppercase}.map-toolbar select{background:var(--paper2);border:1px solid var(--line);padding:8px 10px;color:var(--ink);font:13px 'Libre Baskerville',serif}.map-toolbar label{font-weight:700}.map-loading{padding:20px;text-align:center;color:var(--muted)}#vilanova-map{height:470px;border:1px solid var(--ink);background:#e4ddce;z-index:1}.map-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:11px 'Oswald',sans-serif;color:var(--muted);padding:8px 0}.map-note{font-size:11px;color:var(--muted);max-width:900px}.leaflet-popup-content{font:13px/1.5 'Libre Baskerville',serif}.leaflet-popup-content a{color:var(--red);text-decoration:underline}.featured-map-marker{background:#762d28;border:2px solid #fff;border-radius:50%;color:#fff;text-align:center;font:700 17px/24px Arial;box-shadow:0 1px 6px rgba(0,0,0,.45)}.featured-map-marker span{display:block}
 @media(max-width:600px){#vilanova-map{height:390px}.map-toolbar{align-items:stretch}.map-toolbar select{flex:1;min-width:45%}}
 </style>
 <meta property="og:locale" content="es_AR">
@@ -107,7 +107,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 </section>
 <section class="section" id="vilanova-ai-map">
  <div class="section-title"><h2>Mapa de Escobar</h2><span>Comercios e instituciones</span></div>
- <p class="map-intro">Comercios, empresas, instituciones educativas y espacios culturales de las localidades del partido de Escobar.</p>
+ <p class="map-intro">Comercios, empresas, instituciones educativas y espacios culturales de las localidades del partido de Escobar. <a href="radar-empresarial/comercios-garin.html">Ver mapa comercial ampliado de Garín: 20 comercios y servicios.</a></p>
  <div class="map-toolbar">
   <label for="vam-category">Categoría</label><select id="vam-category"><option value="">Todas</option><option value="comercio">Comercios</option><option value="empresa">Empresas e industria</option><option value="educacion">Universidades y educación</option><option value="cultura">Cultura</option><option value="municipal">Instituciones municipales</option><option value="institucion">Otras instituciones</option></select>
   <label for="vam-locality">Localidad</label><select id="vam-locality"><option value="">Todas</option><option>Belén de Escobar</option><option>Garín</option><option>Ingeniero Maschwitz</option><option>Maquinista Savio</option><option>Matheu</option><option>Loma Verde</option><option>24 de Febrero</option></select>
@@ -161,8 +161,10 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
   const filtered=records.filter(r=>(!cat||r.category===cat)&&(!loc||r.locality===loc)&&Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon)));
   filtered.forEach(r=>{
    const google=r.google_maps_url||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([r.name,r.address,r.locality,'Buenos Aires'].filter(Boolean).join(', ')));
-   const popup='<strong>'+esc(r.name)+'</strong><br>'+esc(r.category_label||r.category)+' · '+esc(r.locality)+'<br>'+esc(r.address||'Ubicación aproximada')+'<br><small>Verificado: '+esc(r.verified_at||'Sin fecha')+'</small><br><a href="'+esc(google)+'" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>'+(r.source_url?'<br><a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">Fuente del registro</a>':'');
-   const marker=L.marker([Number(r.lat),Number(r.lon)]).bindPopup(popup).addTo(map);markers.push(marker);
+   const featureNote=r.featured_note?'<br><strong>'+esc(r.featured_note)+'</strong>':'';
+   const popup='<strong>'+esc(r.name)+'</strong><br>'+esc(r.category_label||r.category)+' · '+esc(r.locality)+'<br>'+esc(r.address||'Ubicación aproximada')+featureNote+'<br><small>Verificado: '+esc(r.verified_at||'Sin fecha')+'</small><br><a href="'+esc(google)+'" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>'+(r.source_url?'<br><a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">Fuente del registro</a>':'');
+   const icon=r.featured?L.divIcon({className:'featured-map-marker',html:'<span>★</span>',iconSize:[28,28],iconAnchor:[14,14]}):undefined;
+   const marker=L.marker([Number(r.lat),Number(r.lon)],icon?{icon}:{}).bindPopup(popup).addTo(map);markers.push(marker);
   });
 
  }
