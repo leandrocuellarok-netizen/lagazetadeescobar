@@ -497,14 +497,14 @@ def render_radar_page(data) -> str:
         '<link rel="stylesheet" href="../noticias/estilos.css"></head>\n'
         '<body><header class="wrap"><div class="masthead"><div class="edition">Cobertura empresarial publicada · Fuentes y fechas registradas</div>\n'
         '<a class="brand" href="../index.html">La Gaceta de Escobar</a><p class="motto">Noticias · Negocios · Comunidad</p><div class="rule"></div></div>\n'
-        '<nav class="site-nav"><a href="../index.html">Gaceta</a><a href="../noticias/">Noticias</a><a href="./">Locales destacados</a><a href="../colaboraciones/">Colaboraciones</a><a href="../publicidad/">Publicidad</a></nav>\n'
+        '<nav class="site-nav"><a href="../index.html">Gaceta</a><a href="../actualidad-automatica/">ACTUALIDAD</a><a href="./">Locales destacados</a><a href="../colaboraciones/">Colaboraciones</a><a href="../publicidad/">Publicidad</a></nav>\n'
         '<div class="editionline"><span>Radar empresarial</span><span>Consulta: ' + checked + '</span><span>Partido de Escobar</span></div></header>\n'
         '<main class="wrap archive"><p class="kicker">Empresas, pymes y comercios</p><h1>La actividad productiva, localidad por localidad</h1>\n'
-        '<p class="archive-intro">' + esc(intro) + '</p>\n'
+        '<p class="archive-intro">' + esc(intro) + '</p>\n'\n        '<p class="archive-intro"><a href="comercios-garin.html">Mapa comercial de Garín · 20 comercios y servicios georreferenciados</a></p>\n'
         + ''.join(sections) +
         '<p class="editorial-note">La cobertura se calcula desde páginas individuales publicadas en noticias/. Cada ficha contabilizada debe incluir fecha del hecho, categoría empresarial, localidad explícita, fuente enlazada, hora de consulta y nota de alcance. Una fuente consultada acredita trazabilidad, no verificación independiente. Las notas distritales no se asignan a una localidad.</p>\n'
         '<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ESCOBAR/radar-empresarial.json">Consultar datos y trazabilidad</a> · <a href="../DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></div></main>\n'
-        '<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Escobar</a><p>Información empresarial local con atribución y límites de evidencia.</p><p><a href="../publicidad/">Publicidad</a></p></div></footer></body></html>'
+        '<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Escobar</a><p>Información empresarial local con atribución y límites de evidencia.</p><p><a href="../publicidad/">Publicidad</a> · <a href="comercios-garin.html">Mapa comercial de Garín</a></p></div></footer></body></html>'
     )
 
 
