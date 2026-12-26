@@ -2,7 +2,7 @@
   "schema_version": 1,
   "product": "Vilanova AI Map Escobar",
   "description": "Directorio geográfico de comercios, empresas, universidades, centros culturales e instituciones municipales del Partido de Escobar.",
-  "updated_at": "2026-12-25T21:45:00-03:00",
+  "updated_at": "2026-12-26T10:24:00-03:00",
   "attribution": "Cartografía base © OpenStreetMap contributors. Los registros deben incluir fuente verificable y fecha de última verificación.",
   "policy": "No extraer ni copiar masivamente datos de Google Maps. Usar Google Maps únicamente como enlace externo de consulta. Incorporar registros con ubicación comprobada desde fuentes institucionales, directorios abiertos, OpenStreetMap u otras fuentes autorizadas.",
   "places": [
@@ -349,14 +349,174 @@
       "verified_at": "2026-12-25T21:45:00-03:00",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ferreter%C3%ADa%20Cabildo%2C%20Cabildo%202954%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
       "status": "publicado"
+    },
+    {
+      "id": "savio-farmacia-mianfa",
+      "name": "Farmacia Mianfa S.C.S.",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Maquinista Savio",
+      "address": "Ruta Provincial 26 1368, Maquinista Savio, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.410804,
+      "lon": -58.772475,
+      "source_url": "https://farmaciasdeturnoya.com.ar/farmacia/farmacia-mianfa-scs-4711",
+      "source_name": "Farmacias de Turno Ya; dirección contrastada con cartillas de obras sociales; coordenadas del enlace Google Maps",
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=-34.41080400%2C-58.77247500",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Mianfa+SCS+Ruta+26+1368+Maquinista+Savio+Escobar",
+      "status": "publicado"
+    },
+    {
+      "id": "savio-farmacia-gonzalve-laboratorio",
+      "name": "Farmacia Gonzalve Laboratorio",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Maquinista Savio",
+      "address": "Ruta Provincial 26 2495, Maquinista Savio, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.4052847,
+      "lon": -58.7694228,
+      "source_url": "https://ar.near-place.com/farmacia-gonzalve-laboratorio-ruta-provincial-26-2495-maquinista-savio",
+      "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
+      "coordinate_source_url": "https://ar.near-place.com/farmacia-gonzalve-laboratorio-ruta-provincial-26-2495-maquinista-savio",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Gonzalve+Laboratorio+Ruta+Provincial+26+2495+Maquinista+Savio",
+      "status": "publicado"
+    },
+    {
+      "id": "garin-farmacia-koiffman",
+      "name": "Farmacia Koiffman",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Garín",
+      "address": "Presidente Perón 485, Garín, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.4198057,
+      "lon": -58.7394252,
+      "source_url": "https://ar.near-place.com/farmacia-koiffman-pte-peron-485-garin",
+      "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
+      "coordinate_source_url": "https://ar.near-place.com/farmacia-koiffman-pte-peron-485-garin",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Koiffman+Presidente+Peron+485+Garin",
+      "status": "publicado"
+    },
+    {
+      "id": "garin-farmacia-casiro",
+      "name": "Farmacia Casiro",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Garín",
+      "address": "Cabildo 2948, Garín, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.4250693,
+      "lon": -58.7380921,
+      "source_url": "https://ar.near-place.com/pharmacy-nearby-farmacia-casiro-cabildo-2948-garin",
+      "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; listado de farmacias adheridas",
+      "coordinate_source_url": "https://ar.near-place.com/pharmacy-nearby-farmacia-casiro-cabildo-2948-garin",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Casiro+Cabildo+2948+Garin",
+      "status": "publicado"
+    },
+    {
+      "id": "maschwitz-farmacia-estrada",
+      "name": "Farmacia Estrada",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Ingeniero Maschwitz",
+      "address": "Chacabuco 1027, Ingeniero Maschwitz, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.385007,
+      "lon": -58.736223,
+      "source_url": "https://ar.near-place.com/pharmacy-nearby-farmacia-estrada-chacabuco-1027-ingeniero-maschwitz",
+      "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
+      "coordinate_source_url": "https://ar.near-place.com/pharmacy-nearby-farmacia-estrada-chacabuco-1027-ingeniero-maschwitz",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Estrada+Chacabuco+1027+Ingeniero+Maschwitz",
+      "status": "publicado"
+    },
+    {
+      "id": "maschwitz-northfarma",
+      "name": "Northfarma SCS",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Ingeniero Maschwitz",
+      "address": "Colectora Este Ramal Escobar 2451, Ingeniero Maschwitz, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.379717,
+      "lon": -58.750821,
+      "source_url": "https://ar.near-place.com/pharmacy-nearby-northfarma-scs-colectora-este-ramal-escobar-2451-ingeniero-maschwitz",
+      "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; registro de farmacias OSFATLyF",
+      "coordinate_source_url": "https://ar.near-place.com/pharmacy-nearby-northfarma-scs-colectora-este-ramal-escobar-2451-ingeniero-maschwitz",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Northfarma+SCS+Colectora+Este+2451+Ingeniero+Maschwitz",
+      "status": "publicado"
+    },
+    {
+      "id": "escobar-farmacia-mb",
+      "name": "Farmacia MB",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Belén de Escobar",
+      "address": "Juan P. Asborno 498, Belén de Escobar, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.347622,
+      "lon": -58.79306,
+      "source_url": "https://ar.near-place.com/farmacia-mb-fzj-jaun-p-asborno-498-belen-de-escobar/de",
+      "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
+      "coordinate_source_url": "https://ar.near-place.com/farmacia-mb-fzj-jaun-p-asborno-498-belen-de-escobar/de",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+MB+Juan+P+Asborno+498+Belen+de+Escobar",
+      "status": "publicado"
+    },
+    {
+      "id": "escobar-farmacia-mantoan",
+      "name": "Farmacia Mantoan",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Belén de Escobar",
+      "address": "Mateo Gelves 404, Belén de Escobar, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.34539,
+      "lon": -58.7886,
+      "source_url": "https://mapcarta.com/es/N829645649",
+      "source_name": "OpenStreetMap, consultado mediante Mapcarta: farmacia identificada, domicilio y coordenadas",
+      "coordinate_source_url": "https://www.openstreetmap.org/node/829645649",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Mantoan+Mateo+Gelves+404+Belen+de+Escobar",
+      "status": "publicado"
+    },
+    {
+      "id": "loma-verde-farmacia-loma-verde",
+      "name": "Farmacia Loma Verde",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Loma Verde",
+      "address": "RN9 Km 55,5, Colectora Este y Calle 117, Loma Verde, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.4020662,
+      "lon": -58.7341167,
+      "source_url": "https://ar.near-place.com/farmacia-loma-verde-rn9-km-555-colectora-este-y-calle-117-loma-verde-belen-de-escobar",
+      "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; registro de farmacias adheridas",
+      "coordinate_source_url": "https://ar.near-place.com/farmacia-loma-verde-rn9-km-555-colectora-este-y-calle-117-loma-verde-belen-de-escobar",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Loma+Verde+RN9+Km+55.5+Colectora+Este+Calle+117",
+      "status": "publicado"
+    },
+    {
+      "id": "matheu-farmacia-martin",
+      "name": "Farmacia Martín",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Matheu",
+      "address": "Av. Sarmiento 13, Matheu, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.38404,
+      "lon": -58.825586,
+      "source_url": "https://farmaciasdeturnoya.com.ar/farmacia/farmacia-martn-3441",
+      "source_name": "Farmacias de Turno Ya: ficha de farmacia, domicilio y enlace de coordenadas de Google Maps",
+      "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=-34.38404000%2C-58.82558600",
+      "verified_at": "2026-12-26T10:24:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Martin+Av+Sarmiento+13+Matheu+Escobar",
+      "status": "publicado"
     }
   ],
   "coverage_notes": {
-    "locality": "Garín",
-    "focus_area": "Garín (Avenida General Belgrano) y Loma Verde (Plaza Industrial Escobar)",
-    "phase": "ampliación de comercios locales",
-    "added_count": 17,
-    "coverage_limit": "El mapa incorpora 20 comercios y servicios de Garín en total: tres fichas previas (Lemon Pie, Farmacia Kraus y COTO) y 17 nuevas ubicaciones georreferenciadas. Las coordenadas se atribuyen a los directorios abiertos citados en cada ficha. Cada marcador enlaza a Google Maps. Aroma Pizza se destaca especialmente.",
+    "locality": "Partido de Escobar",
+    "focus_area": "Garín, Belén de Escobar, Ingeniero Maschwitz, Maquinista Savio, Loma Verde y Matheu",
+    "phase": "ampliación del mapa comercial con farmacias georreferenciadas",
+    "added_count": 27,
+    "coverage_limit": "El mapa contiene 20 comercios y servicios de Garín de la primera etapa y 10 farmacias nuevas distribuidas entre Maquinista Savio, Garín, Belén de Escobar, Ingeniero Maschwitz, Loma Verde y Matheu. Cada ficha conserva una fuente de ubicación y un enlace individual de consulta en Google Maps.",
     "directories_consulted": [
       {
         "name": "Escobar Municipio — Comercios Locales",
@@ -385,6 +545,22 @@
       {
         "name": "Google Maps — búsqueda pública de comercios en Avenida General Belgrano",
         "url": "https://www.google.com/maps/search/comercios+Av+General+Belgrano+Gar%C3%ADn+Buenos+Aires"
+      },
+      {
+        "name": "Dirección de Acción Social para el SPB — Farmacias adheridas",
+        "url": "https://web.accionsocialspb.org.ar/dpasdoswp/farmacias-adheridas/"
+      },
+      {
+        "name": "Farmacias de Turno Ya — Escobar y localidades",
+        "url": "https://farmaciasdeturnoya.com.ar/localidad/escobar-P0-C220"
+      },
+      {
+        "name": "Near-place — fichas y coordenadas de farmacias",
+        "url": "https://ar.near-place.com/"
+      },
+      {
+        "name": "Mapcarta / OpenStreetMap — farmacia Mantoan",
+        "url": "https://mapcarta.com/es/N829645649"
       }
     ],
     "pending_candidates": [
@@ -419,28 +595,53 @@
         "reason": "Ficha de negocio en Google Maps; falta corroboración de coordenada con fuente abierta."
       }
     ],
-    "last_verification": "2026-12-25T21:45:00-03:00",
+    "last_verification": "2026-12-26T10:24:00-03:00",
     "latest_sources": [
       {
-        "name": "Navarrete Propiedades — Plaza Industrial Escobar",
-        "url": "https://www.navarreteprop.com.ar/d/31204-PLAZA-INDUSTRIAL-ESCOBAR-en-Loma-Verde"
+        "name": "Farmacias adheridas — Dirección de Acción Social para el SPB",
+        "url": "https://web.accionsocialspb.org.ar/dpasdoswp/farmacias-adheridas/"
       },
       {
-        "name": "Mapcarta — objeto Plaza Industrial Escobar basado en OpenStreetMap",
-        "url": "https://mapcarta.com/es/W1135593555"
+        "name": "Farmacias de Turno Ya — Escobar",
+        "url": "https://farmaciasdeturnoya.com.ar/localidad/escobar-P0-C220"
       },
       {
-        "name": "OpenStreetMap — way 1135593555",
-        "url": "https://www.openstreetmap.org/way/1135593555"
+        "name": "Mapcarta — Mantoan / OpenStreetMap",
+        "url": "https://mapcarta.com/es/N829645649"
+      },
+      {
+        "name": "Near-place — Farmacia Casiro",
+        "url": "https://ar.near-place.com/pharmacy-nearby-farmacia-casiro-cabildo-2948-garin"
+      },
+      {
+        "name": "Near-place — Farmacia Estrada",
+        "url": "https://ar.near-place.com/pharmacy-nearby-farmacia-estrada-chacabuco-1027-ingeniero-maschwitz"
+      },
+      {
+        "name": "Near-place — Northfarma SCS",
+        "url": "https://ar.near-place.com/pharmacy-nearby-northfarma-scs-colectora-este-ramal-escobar-2451-ingeniero-maschwitz"
+      },
+      {
+        "name": "Google Maps — Farmacia Mianfa",
+        "url": "https://www.google.com/maps/dir/?api=1&destination=-34.41080400%2C-58.77247500"
+      },
+      {
+        "name": "Google Maps — Farmacia Martín",
+        "url": "https://www.google.com/maps/dir/?api=1&destination=-34.38404000%2C-58.82558600"
       }
     ],
     "pending_localities": [
-      "Belén de Escobar",
-      "Ingeniero Maschwitz",
-      "Maquinista Savio",
-      "Matheu",
       "24 de Febrero"
     ],
-    "featured_business": "Aroma Pizza · Av. Fructuoso Díaz 630 · 4,3/5 y 295 reseñas en Google Maps al momento de consulta."
+    "featured_business": "Aroma Pizza · Av. Fructuoso Díaz 630 · 4,3/5 y 295 reseñas en Google Maps al momento de consulta.",
+    "pharmacy_expansion_count": 10,
+    "pharmacy_expansion_localities": [
+      "Maquinista Savio",
+      "Garín",
+      "Belén de Escobar",
+      "Ingeniero Maschwitz",
+      "Loma Verde",
+      "Matheu"
+    ]
   }
 }
