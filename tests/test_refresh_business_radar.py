@@ -193,10 +193,12 @@ class RadarTests(unittest.TestCase):
         rendered = radar.render_radar_page(data)
         self.assertNotIn("../noticias/garin.html", rendered)
         self.assertNotIn("Empresa de Garín", rendered)
-        self.assertIn('<a href="../noticias/">Noticias</a>', rendered)
+        self.assertIn('<a href="../actualidad-automatica/">ACTUALIDAD</a>', rendered)
         self.assertIn('<a href="./">Locales destacados</a>', rendered)
         self.assertIn('<a href="../colaboraciones/">Colaboraciones</a>', rendered)
         self.assertIn('<a href="../publicidad/">Publicidad</a>', rendered)
+        self.assertIn('comercios-garin.html', rendered)
+        self.assertIn('Mapa comercial de Garín', rendered)
         self.assertIn("Matheu", rendered)
         self.assertNotIn("Pista RSS sin ficha publicada", rendered)
 
