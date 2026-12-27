@@ -7690,6 +7690,48 @@
         "mencion_territorial_no_confirmada": 6
       },
       "errors": []
+    },
+    {
+      "checked_at": "2026-12-27T15:24:29.615305+00:00",
+      "checked_at_local": "27/12/2026 12:24 ART",
+      "feeds_ok": 13,
+      "items_checked": 60,
+      "new_stories": 0,
+      "new_localities": [],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 3,
+      "discovery_localities": [
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "discovery_coverage_gaps": [
+        "Belén de Escobar",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "enlace_editorial_no_resuelto": 46,
+        "fuera_de_ventana_temporal": 5,
+        "contenido_no_empresarial_en_titular_o_bajada": 3,
+        "mencion_territorial_no_confirmada": 4
+      },
+      "errors": []
     }
   ]
 }
