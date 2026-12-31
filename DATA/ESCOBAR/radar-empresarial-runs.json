@@ -8647,6 +8647,77 @@
         "mencion_territorial_no_confirmada": 4
       },
       "errors": []
+    },
+    {
+      "checked_at": "2026-12-31T23:42:20.045878+00:00",
+      "checked_at_local": "31/12/2026 20:42 ART",
+      "feeds_ok": 7,
+      "items_checked": 14,
+      "new_stories": 0,
+      "new_localities": [],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 3,
+      "discovery_localities": [
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "discovery_coverage_gaps": [
+        "Belén de Escobar",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS"
+      ],
+      "rejection_counts": {
+        "fuera_de_ventana_temporal": 6,
+        "contenido_no_empresarial_en_titular_o_bajada": 3,
+        "mencion_territorial_no_confirmada": 4
+      },
+      "errors": [
+        {
+          "locality": "Belén de Escobar",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Garín",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Ingeniero Maschwitz",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "24 de Febrero",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ]
     }
   ]
 }
