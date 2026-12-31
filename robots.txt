@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /bandeja-editorial/
+Disallow: /DOCUMENTOS/
+Disallow: /ARQUITECTURA/
+Sitemap: https://leandrocuellarok-netizen.github.io/lagazetadeescobar/sitemap.xml
