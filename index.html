@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Libre+Baskerville:wght@400;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#eee7d9;--paper2:#f8f4eb;--ink:#211d18;--muted:#71695e;--line:#8b8173;--red:#762d28;--soft:#ded4c3;--dark:#24211d}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 'Libre Baskerville',Georgia,serif}header.wrap{display:contents}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}.section[id]{scroll-margin-top:96px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 'Libre Baskerville',Georgia,serif}header.wrap{display:contents}
 a{color:inherit;text-decoration:none}a:hover{color:var(--red)}.wrap{width:min(1200px,calc(100% - 36px));margin:auto}
 .utility{border-bottom:1px solid var(--line);font:12px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.08em}.utility .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 0}
 .mast{text-align:center;padding:17px 0 9px}.mast .edition{font:12px 'Oswald',sans-serif;letter-spacing:.22em;text-transform:uppercase}.mast h1{font:clamp(43px,8vw,88px)/1 'UnifrakturMaguntia',serif;margin:5px 0 0;font-weight:400}.mast .motto{font:italic 13px 'Libre Baskerville',serif;letter-spacing:.02em;margin:3px 0 13px}
@@ -152,10 +152,10 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
 (async function(){
- const mapEl=document.getElementById('vilanova-map'); if(!mapEl)return; if(!window.L){mapEl.innerHTML='<p class="map-loading">El mapa no está disponible en este momento. Consultá el directorio por localidad.</p>'; return;}
+ const mapEl=document.getElementById('vilanova-map'); if(!mapEl)return; if(!window.L){mapEl.innerHTML='<p class="map-loading" role="alert">El mapa interactivo no pudo iniciarse. Consultá el directorio por localidad o recargá la página.</p>';const status=document.getElementById('map-status');if(status)status.textContent='Cartografía no disponible';return;}
  const map=L.map('vilanova-map',{scrollWheelZoom:false,zoomControl:true,preferCanvas:true}).setView([-34.35,-58.75],11);
  L.control.scale({imperial:false,metric:true,position:'bottomleft'}).addTo(map);
- L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+ const tiles=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);tiles.on('tileerror',()=>{const status=document.getElementById('map-status');if(status)status.textContent='No se pudieron cargar algunas teselas; verificá tu conexión.';});
  let records=[],markers=[];
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function draw(){
