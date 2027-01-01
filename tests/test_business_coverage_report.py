@@ -61,10 +61,10 @@ class BusinessCoverageReportTests(unittest.TestCase):
         self.assertIn('href="https://leandrocuellarok-netizen.github.io/lagazetadeescobar/territorio/cobertura-empresarial.html"', html)
         self.assertNotIn("/eldiarioescobarense/", html)
 
-    def test_homepage_links_to_report(self):
+    def test_homepage_keeps_coverage_report_out_of_primary_content(self):
         home = HOME.read_text(encoding="utf-8")
-        self.assertIn('href="territorio/cobertura-empresarial.html"', home)
-        self.assertIn("Cobertura por localidad", home)
+        self.assertNotIn('href="territorio/cobertura-empresarial.html"', home)
+        self.assertNotIn("Cobertura por localidad", home)
 
 
 if __name__ == "__main__":
