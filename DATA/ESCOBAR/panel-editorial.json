@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 49,
-  "source_documented_count": 49,
+  "published_count": 57,
+  "source_documented_count": 57,
   "source_missing_count": 0,
   "consultation_recorded_count": 21,
   "source_consulted_at_count": 21,
-  "consultation_pending_count": 28,
+  "consultation_pending_count": 36,
   "event_date_recorded_count": 14,
-  "source_publication_date_count": 74,
+  "source_publication_date_count": 84,
   "record_quality_complete_count": 21,
-  "record_quality_pending_count": 28,
-  "evidence_note_count": 49,
+  "record_quality_pending_count": 36,
+  "evidence_note_count": 57,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -24,7 +24,7 @@
     "Matheu",
     "24 de Febrero"
   ],
-  "district_article_count": 8,
+  "district_article_count": 9,
   "district_business_article_count": 1,
   "latest_publication": {
     "title": "Vecinos de Maschwitz marcharon para pedir la relocalización de la planta de baterías",
@@ -33,13 +33,33 @@
     "label": "02/12/2026 18:08 ART",
     "path": "maschwitz-reclamo-vecinal-relocacion-planta-baterias-2026.html"
   },
-  "verification_queue_count": 28,
+  "verification_queue_count": 36,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 20,
+  "verification_queue_omitted_count": 28,
   "verification_queue": [
     {
-      "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
-      "title": "Empresas y comercios de Escobar pueden sumarse a la Red Sostenible hasta el 30 de diciembre",
+      "path": "24-de-febrero-caps-juan-carlos-selles-guardia-2026-12-31.html",
+      "title": "El CAPS Juan Carlos Selles ofrece guardia clínica las 24 horas en 24 de Febrero",
+      "locality": "24 de Febrero",
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 1,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
+    {
+      "path": "belen-canton-allanamiento-descargo-cannabis-2026-12-31.html",
+      "title": "El allanamiento en El Cantón abrió una controversia por permisos de cannabis medicinal",
+      "locality": "Belén de Escobar",
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 3,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
+    {
+      "path": "cout-escobar-consulta-vecinal-2027-2026-12-31.html",
+      "title": "Escobar abrió una nueva instancia de consulta sobre el Código de Ordenamiento Urbano",
       "locality": "Partido de Escobar",
       "published_at": null,
       "published_label": null,
@@ -48,134 +68,122 @@
       "next_action": "Confirmar la fecha y hora de publicación de la ficha."
     },
     {
-      "path": "colegio-cereijo-118-egresados.html",
-      "title": "El Colegio Cereijo despidió a 118 egresados y distinguió a 20 estudiantes",
-      "locality": "Belén de Escobar",
-      "published_at": "2026-11-30T13:30:00-03:00",
-      "published_label": "30/11/2026 13:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 3,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
-    },
-    {
-      "path": "hospital-bicentenario-garin-sala-formacion.html",
-      "title": "El Hospital del Bicentenario abrió una sala de formación para profesionales de Garín",
+      "path": "garin-vecino-base-antartica-belgrano-ii-2026-12-31.html",
+      "title": "Un vecino de Garín integrará la conducción de la Base Antártica Belgrano II",
       "locality": "Garín",
-      "published_at": "2026-11-30T13:30:00-03:00",
-      "published_label": "30/11/2026 13:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 3,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 1,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
     },
     {
-      "path": "presupuesto-2027-escobar-aprobado.html",
-      "title": "El Concejo aprobó el Presupuesto 2027 por $410.000 millones",
-      "locality": "Partido de Escobar",
-      "published_at": "2026-11-30T13:30:00-03:00",
-      "published_label": "30/11/2026 13:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 3,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
-    },
-    {
-      "path": "red-gas-maschwitz-300-viviendas.html",
-      "title": "Doña Justa: terminó la ampliación de gas y 300 viviendas podrán conectarse",
-      "locality": "Ingeniero Maschwitz",
-      "published_at": "2026-11-30T13:30:00-03:00",
-      "published_label": "30/11/2026 13:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 3,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
-    },
-    {
-      "path": "genia-ia-soberana-escobar-piloto-2026.html",
-      "title": "Escobar alojará el servidor de un piloto de IA soberana para seis municipios",
-      "locality": "Partido de Escobar",
-      "published_at": "2026-11-30T13:56:00-03:00",
-      "published_label": "30/11/2026 13:56 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 4,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
-    },
-    {
-      "path": "bomberos-savio-subsidio-jornada-solidaria-2026.html",
-      "title": "Bomberos de Maquinista Savio recibieron un subsidio para avanzar con el cerramiento del destacamento",
-      "locality": "Maquinista Savio",
-      "published_at": "2026-11-30T14:30:00-03:00",
-      "published_label": "30/11/2026 14:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 3,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
-    },
-    {
-      "path": "colonia-adultos-mayores-loma-verde-2027.html",
-      "title": "El Club Italiano de Loma Verde será sede de la Colonia de Verano para adultos mayores",
+      "path": "loma-verde-caps-marta-velazco-guardia-ano-nuevo-2026-12-31.html",
+      "title": "El CAPS Marta Velazco figura con guardia general las 24 horas en Loma Verde",
       "locality": "Loma Verde",
-      "published_at": "2026-11-30T14:30:00-03:00",
-      "published_label": "30/11/2026 14:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 2,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 1,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
+    {
+      "path": "maquinista-savio-carlos-serquis-bomberos-jefe-2026-12-31.html",
+      "title": "Carlos Serquis asumió como jefe del Cuerpo de Bomberos Voluntarios de Maquinista Savio",
+      "locality": "Maquinista Savio",
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 1,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
+    {
+      "path": "maschwitz-udp-carlos-legaria-guardia-ano-nuevo-2026-12-31.html",
+      "title": "La UDP Carlos Legaria mantiene guardia clínica y pediátrica las 24 horas en Maschwitz",
+      "locality": "Ingeniero Maschwitz",
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 1,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
+    {
+      "path": "matheu-udp-horacio-canesi-guardia-ano-nuevo-2026-12-31.html",
+      "title": "Matheu cuenta con guardia clínica y pediátrica permanente en el Polo Sanitario",
+      "locality": "Matheu",
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 1,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
     }
   ],
   "by_locality": [
     {
       "name": "Belén de Escobar",
-      "article_count": 11,
-      "source_documented_count": 11,
+      "article_count": 12,
+      "source_documented_count": 12,
       "business_articles_with_sources": 3,
       "business_coverage": true
     },
     {
       "name": "Garín",
-      "article_count": 6,
-      "source_documented_count": 6,
+      "article_count": 7,
+      "source_documented_count": 7,
       "business_articles_with_sources": 2,
       "business_coverage": true
     },
     {
       "name": "Ingeniero Maschwitz",
-      "article_count": 9,
-      "source_documented_count": 9,
+      "article_count": 10,
+      "source_documented_count": 10,
       "business_articles_with_sources": 1,
       "business_coverage": true
     },
     {
       "name": "Maquinista Savio",
-      "article_count": 5,
-      "source_documented_count": 5,
+      "article_count": 6,
+      "source_documented_count": 6,
       "business_articles_with_sources": 1,
       "business_coverage": true
     },
     {
       "name": "Matheu",
-      "article_count": 3,
-      "source_documented_count": 3,
+      "article_count": 4,
+      "source_documented_count": 4,
       "business_articles_with_sources": 0,
       "business_coverage": false
     },
     {
       "name": "Loma Verde",
-      "article_count": 5,
-      "source_documented_count": 5,
+      "article_count": 6,
+      "source_documented_count": 6,
       "business_articles_with_sources": 4,
       "business_coverage": true
     },
     {
       "name": "24 de Febrero",
-      "article_count": 2,
-      "source_documented_count": 2,
+      "article_count": 3,
+      "source_documented_count": 3,
       "business_articles_with_sources": 0,
       "business_coverage": false
     }
   ],
   "by_category": [
     {
+      "name": "Salud y servicios públicos",
+      "count": 4
+    },
+    {
+      "name": "Seguridad y justicia",
+      "count": 4
+    },
+    {
       "name": "Economía y empresas",
       "count": 3
     },
     {
-      "name": "Seguridad y justicia",
+      "name": "Política e instituciones",
       "count": 3
     },
     {
@@ -199,11 +207,11 @@
       "count": 2
     },
     {
-      "name": "Obras públicas y transparencia",
+      "name": "Instituciones y comunidad",
       "count": 2
     },
     {
-      "name": "Política e instituciones",
+      "name": "Obras públicas y transparencia",
       "count": 2
     },
     {
@@ -232,6 +240,10 @@
     },
     {
       "name": "Comunidad y bienestar animal",
+      "count": 1
+    },
+    {
+      "name": "Comunidad y reconocimiento",
       "count": 1
     },
     {
@@ -268,10 +280,6 @@
     },
     {
       "name": "Innovación pública y tecnología",
-      "count": 1
-    },
-    {
-      "name": "Instituciones y comunidad",
       "count": 1
     },
     {
@@ -320,6 +328,34 @@
     }
   ],
   "articles": [
+    {
+      "path": "24-de-febrero-caps-juan-carlos-selles-guardia-2026-12-31.html",
+      "title": "El CAPS Juan Carlos Selles ofrece guardia clínica las 24 horas en 24 de Febrero",
+      "deck": "El directorio sanitario municipal ubica el centro en Pablo Marín, dentro del barrio 24 de Febrero, y consigna atención clínica permanente.",
+      "locality": "24 de Febrero",
+      "location_detail": null,
+      "category": "Salud y servicios públicos",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://www.escobar.gob.ar/municipio/guardias/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/municipio/guardias/",
+          "attribution": "Municipalidad de Escobar, directorio oficial de guardias consultado el 31 de diciembre de 2026. El CAPS Juan Carlos Selles ofrece guardia clínica las 24 horas en 24 de Febrero / información institucional.",
+          "publication_date": "2026-12-31"
+        }
+      ],
+      "source_count": 1,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
+      "business_category": false
+    },
     {
       "path": "24-febrero-conecta-votacion-proyectos-2026.html",
       "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
@@ -427,6 +463,46 @@
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
       "business_category": true
+    },
+    {
+      "path": "belen-canton-allanamiento-descargo-cannabis-2026-12-31.html",
+      "title": "El allanamiento en El Cantón abrió una controversia por permisos de cannabis medicinal",
+      "deck": "El procedimiento del 29 de diciembre en El Cantón derivó en un contrapunto entre la información oficial y el descargo de la defensa. La causa continúa bajo investigación judicial.",
+      "locality": "Belén de Escobar",
+      "location_detail": null,
+      "category": "Seguridad y justicia",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/secuestraron-175-kilos-de-marihuana-y-detuvieron-a-una-mujer-en-el-barrio-privado-el-canton",
+        "https://www.redaccionnorte.com.ar/escobar-polemica-por-el-allanamiento-de-cannabis-en-el-canton-tras-el-descargo-de-la-defensa/",
+        "https://www.zonanortediario.com.ar/30/12/2026/escobar-secuestraron-171-kilos-de-plantas-de-marihuana-y-detuvieron-a-una-mujer-en-el-barrio-privado-el-canton/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.redaccionnorte.com.ar/escobar-polemica-por-el-allanamiento-de-cannabis-en-el-canton-tras-el-descargo-de-la-defensa/",
+          "attribution": "Redacción Norte, 31 de diciembre de 2026. El allanamiento en El Cantón abrió una controversia por permisos de cannabis medicinal / información institucional.",
+          "publication_date": "2026-12-31"
+        },
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/secuestraron-175-kilos-de-marihuana-y-detuvieron-a-una-mujer-en-el-barrio-privado-el-canton",
+          "attribution": "El Diario de Escobar, 31 de diciembre de 2026. El título menciona 175 kilos; el cuerpo de la nota consigna 171 kilos de plantas y cuatro kilos de flores.",
+          "publication_date": "2026-12-31"
+        },
+        {
+          "url": "https://www.zonanortediario.com.ar/30/12/2026/escobar-secuestraron-171-kilos-de-plantas-de-marihuana-y-detuvieron-a-una-mujer-en-el-barrio-privado-el-canton/",
+          "attribution": "Zona Norte Diario, 30 de diciembre de 2026. Secuestraron 171 kilos de plantas de marihuana en El Cantón.",
+          "publication_date": "2026-12-30"
+        }
+      ],
+      "source_count": 3,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
+      "business_category": false
     },
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
@@ -718,6 +794,40 @@
       "consultation_recorded": false,
       "evidence_note_present": true,
       "record_status": "consulta_pendiente",
+      "business_category": false
+    },
+    {
+      "path": "cout-escobar-consulta-vecinal-2027-2026-12-31.html",
+      "title": "Escobar abrió una nueva instancia de consulta sobre el Código de Ordenamiento Urbano",
+      "deck": "El proyecto recibió conformidad técnica de tres organismos provinciales. La Municipalidad informó que los vecinos podrán presentar consultas y aportes entre el 18 de enero y el 12 de febrero de 2027.",
+      "locality": "Partido de Escobar",
+      "location_detail": null,
+      "category": "Política e instituciones",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/escobar-recibio-el-aval-tecnico-de-la-provincia-para-el-nuevo-codigo-urbano-y-abrira-una-consulta-vecinal",
+        "https://www.escobar.gob.ar/participacion-ciudadana"
+      ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/escobar-recibio-el-aval-tecnico-de-la-provincia-para-el-nuevo-codigo-urbano-y-abrira-una-consulta-vecinal",
+          "attribution": "El Diario de Escobar, 31 de diciembre de 2026. Escobar recibió el aval técnico de la Provincia para el nuevo Código Urbano y abrirá una consulta vecinal.",
+          "publication_date": "2026-12-31"
+        },
+        {
+          "url": "https://www.escobar.gob.ar/participacion-ciudadana",
+          "attribution": "Municipalidad de Escobar, portal de participación ciudadana.",
+          "publication_date": null
+        }
+      ],
+      "source_count": 2,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
       "business_category": false
     },
     {
@@ -1076,6 +1186,34 @@
       "consultation_recorded": true,
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
+      "business_category": false
+    },
+    {
+      "path": "garin-vecino-base-antartica-belgrano-ii-2026-12-31.html",
+      "title": "Un vecino de Garín integrará la conducción de la Base Antártica Belgrano II",
+      "deck": "El teniente primero Marcos Ezequiel Rodríguez fue designado segundo jefe de la base durante la segunda etapa de la Campaña Antártica 2026/2027.",
+      "locality": "Garín",
+      "location_detail": null,
+      "category": "Comunidad y reconocimiento",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/un-vecino-de-garin-asumira-como-segundo-jefe-de-la-base-antartica-belgrano-ii"
+      ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/un-vecino-de-garin-asumira-como-segundo-jefe-de-la-base-antartica-belgrano-ii",
+          "attribution": "El Diario de Escobar, 30 de diciembre de 2026. Un vecino de Garín integrará la conducción de la Base Antártica Belgrano II / información institucional.",
+          "publication_date": "2026-12-30"
+        }
+      ],
+      "source_count": 1,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
       "business_category": false
     },
     {
@@ -1443,6 +1581,34 @@
       "business_category": false
     },
     {
+      "path": "loma-verde-caps-marta-velazco-guardia-ano-nuevo-2026-12-31.html",
+      "title": "El CAPS Marta Velazco figura con guardia general las 24 horas en Loma Verde",
+      "deck": "El directorio oficial de Escobar informa atención permanente en el centro de salud de la calle 117, con cobertura de guardia general.",
+      "locality": "Loma Verde",
+      "location_detail": null,
+      "category": "Salud y servicios públicos",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://www.escobar.gob.ar/municipio/guardias/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/municipio/guardias/",
+          "attribution": "Municipalidad de Escobar, directorio oficial de guardias consultado el 31 de diciembre de 2026. El CAPS Marta Velazco figura con guardia general las 24 horas en Loma Verde / información institucional.",
+          "publication_date": "2026-12-31"
+        }
+      ],
+      "source_count": 1,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
+      "business_category": false
+    },
+    {
       "path": "loma-verde-nuevos-centros-comerciales.html",
       "title": "Loma Verde suma nuevos polos comerciales: QUO abrió y otros dos avanzan",
       "deck": "QUO abrió el 24 de noviembre y otros dos desarrollos avanzan. El sitio comercial de Portal Haras publica cifras distintas de las difundidas por la prensa sobre el proyecto mixto de Loma Verde; la discrepancia queda expresamente abierta.",
@@ -1493,6 +1659,34 @@
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
       "business_category": true
+    },
+    {
+      "path": "maquinista-savio-carlos-serquis-bomberos-jefe-2026-12-31.html",
+      "title": "Carlos Serquis asumió como jefe del Cuerpo de Bomberos Voluntarios de Maquinista Savio",
+      "deck": "El oficial auxiliar de dotación tomó la conducción del cuartel el 17 de diciembre, tras más de dos décadas de servicio en la institución.",
+      "locality": "Maquinista Savio",
+      "location_detail": null,
+      "category": "Instituciones y comunidad",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/carlos-serquis-asumio-como-jefe-del-cuerpo-de-bomberos-voluntarios-de-maquinista-savio-es-nuestra-segunda-casa"
+      ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/carlos-serquis-asumio-como-jefe-del-cuerpo-de-bomberos-voluntarios-de-maquinista-savio-es-nuestra-segunda-casa",
+          "attribution": "El Diario de Escobar, 30 de diciembre de 2026. Carlos Serquis asumió como jefe del Cuerpo de Bomberos Voluntarios de Maquinista Savio / información institucional.",
+          "publication_date": "2026-12-30"
+        }
+      ],
+      "source_count": 1,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
+      "business_category": false
     },
     {
       "path": "martin-fierro-salud-escobar-acceso-equitativo-2026.html",
@@ -1612,6 +1806,62 @@
       "consultation_recorded": false,
       "evidence_note_present": true,
       "record_status": "consulta_pendiente",
+      "business_category": false
+    },
+    {
+      "path": "maschwitz-udp-carlos-legaria-guardia-ano-nuevo-2026-12-31.html",
+      "title": "La UDP Carlos Legaria mantiene guardia clínica y pediátrica las 24 horas en Maschwitz",
+      "deck": "El directorio oficial de salud municipal informa atención permanente en la unidad ubicada en El Dorado y Avellaneda, también durante el período de Año Nuevo.",
+      "locality": "Ingeniero Maschwitz",
+      "location_detail": null,
+      "category": "Salud y servicios públicos",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://www.escobar.gob.ar/municipio/guardias/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/municipio/guardias/",
+          "attribution": "Municipalidad de Escobar, directorio oficial de guardias consultado el 31 de diciembre de 2026. La UDP Carlos Legaria mantiene guardia clínica y pediátrica las 24 horas en Maschwitz / información institucional.",
+          "publication_date": "2026-12-31"
+        }
+      ],
+      "source_count": 1,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
+      "business_category": false
+    },
+    {
+      "path": "matheu-udp-horacio-canesi-guardia-ano-nuevo-2026-12-31.html",
+      "title": "Matheu cuenta con guardia clínica y pediátrica permanente en el Polo Sanitario",
+      "deck": "La Municipalidad informa que la UDP Dr. Horacio Canesi funciona las 24 horas, con guardia clínica y pediátrica, laboratorio, internación y radiología.",
+      "locality": "Matheu",
+      "location_detail": null,
+      "category": "Salud y servicios públicos",
+      "published_at": null,
+      "published_label": null,
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://www.escobar.gob.ar/municipio/guardias/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/municipio/guardias/",
+          "attribution": "Municipalidad de Escobar, directorio oficial de guardias consultado el 31 de diciembre de 2026. Matheu cuenta con guardia clínica y pediátrica permanente en el Polo Sanitario / información institucional.",
+          "publication_date": "2026-12-31"
+        }
+      ],
+      "source_count": 1,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "fecha_publicacion_no_identificada",
       "business_category": false
     },
     {
@@ -2210,5 +2460,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 49
+  "archive_group_match_count": 57
 }
