@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-31T23:59:56.596877-03:00",
+  "generated_at": "2027-01-01T00:01:21.372417-03:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "scope": "Partido de Escobar y sus siete localidades",
   "window_hours": 96,
   "total": 0,
   "items": [],
-  "feed_failures": [],
+  "feed_failures": [
+    {
+      "query": "site:hcdescobar.gob.ar Escobar",
+      "error": "HTTPError"
+    },
+    {
+      "query": "\"Maquinista Savio\" OR Matheu OR \"Loma Verde\" OR \"24 de Febrero\" Escobar",
+      "error": "HTTPError"
+    },
+    {
+      "query": "Escobar Buenos Aires obras salud educación seguridad cultura ambiente",
+      "error": "HTTPError"
+    }
+  ],
   "editorial_policy": "Publicación automática de titulares y descripciones públicas sin verificación editorial previa; cada elemento enlaza a su fuente original."
 }
