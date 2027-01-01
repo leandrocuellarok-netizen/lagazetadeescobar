@@ -175,7 +175,24 @@ def render_public_page(stories, now):
         + '<p>Informe ampliado con datos atribuidos y fuentes consultadas.</p></article>'
         for slug, title, category in featured
     ]
+    curated = [
+        ("../noticias/cout-escobar-consulta-vecinal-2027-2026-12-31.html", "Partido de Escobar · Política e instituciones", "Escobar abrió una nueva instancia de consulta sobre el Código de Ordenamiento Urbano", "El proyecto recibió conformidad técnica provincial y tendrá una etapa de consultas ciudadanas del 18 de enero al 12 de febrero de 2027."),
+        ("../noticias/belen-canton-allanamiento-descargo-cannabis-2026-12-31.html", "Belén de Escobar · Seguridad y justicia", "El allanamiento en El Cantón abrió una controversia por permisos de cannabis medicinal", "El procedimiento derivó en un contrapunto entre la información oficial y el descargo de la defensa. La causa continúa bajo investigación judicial."),
+        ("../noticias/garin-vecino-base-antartica-belgrano-ii-2026-12-31.html", "Garín · Comunidad e instituciones", "Un vecino de Garín integrará la conducción de la Base Antártica Belgrano II", "El teniente primero Marcos Ezequiel Rodríguez fue designado segundo jefe de la base durante la Campaña Antártica 2026/2027."),
+        ("../noticias/maschwitz-udp-carlos-legaria-guardia-ano-nuevo-2026-12-31.html", "Ingeniero Maschwitz · Salud y servicios públicos", "La UDP Carlos Legaria mantiene guardia clínica y pediátrica las 24 horas", "El directorio municipal informa atención permanente en la unidad ubicada en El Dorado y Avellaneda."),
+        ("../noticias/maquinista-savio-carlos-serquis-bomberos-jefe-2026-12-31.html", "Maquinista Savio · Instituciones y comunidad", "Carlos Serquis asumió como jefe del Cuerpo de Bomberos Voluntarios", "El oficial auxiliar de dotación tomó la conducción del cuartel el 17 de diciembre, tras más de dos décadas de servicio."),
+        ("../noticias/matheu-udp-horacio-canesi-guardia-ano-nuevo-2026-12-31.html", "Matheu · Salud y servicios públicos", "Matheu cuenta con guardia clínica y pediátrica permanente en el Polo Sanitario", "El directorio municipal informa la disponibilidad de guardia clínica y pediátrica durante las 24 horas."),
+        ("../noticias/loma-verde-caps-marta-velazco-guardia-ano-nuevo-2026-12-31.html", "Loma Verde · Salud y servicios públicos", "El CAPS Marta Velazco figura con guardia general las 24 horas", "El directorio municipal incluye al centro de atención primaria entre los servicios permanentes."),
+        ("../noticias/24-de-febrero-caps-juan-carlos-selles-guardia-2026-12-31.html", "Barrio 24 de Febrero · Garín · Salud y servicios públicos", "El CAPS Juan Carlos Selles ofrece guardia clínica las 24 horas", "El centro está ubicado en el barrio 24 de Febrero de Garín, según la cartilla sanitaria municipal."),
+    ]
+    curated_cards = [
+        '<article class="story"><p class="meta">' + html.escape(label) + ' · 31 de diciembre de 2026</p>'
+        + '<h2><a href="' + html.escape(url, quote=True) + '">' + html.escape(title) + '</a></h2>'
+        + '<p>' + html.escape(description) + '</p></article>'
+        for url, label, title, description in curated
+    ]
     content = '<section class="featured-section"><h2>Informes especiales</h2>' + "".join(featured_cards) + '</section>'
+    content += '<section class="latest-section"><h2>Últimas publicaciones de La Gaceta</h2>' + "".join(curated_cards) + '</section>'
     content += '<section class="latest-section"><h2>Últimas publicaciones públicas</h2>' + ("".join(cards) or "<p>No se encontraron publicaciones recientes en las fuentes consultadas.</p>") + '</section>'
     generated = now.strftime("%d/%m/%Y %H:%M")
     document = """<!doctype html>
