@@ -79,3 +79,8 @@ a:hover{color:#72502f}
 
 /* Menú global fijo en todas las páginas internas */
 .site-nav{position:sticky;top:0;z-index:1000;background:var(--paper,#eee7d9);box-shadow:0 2px 5px rgba(33,29,24,.12)}
+
+/* Navegación persistente y anclas visibles */
+html{scroll-padding-top:72px}
+.site-nav{position:sticky;top:0;z-index:1000;background:var(--paper);isolation:isolate;box-shadow:0 2px 5px rgba(33,29,24,.12)}
+.site-nav a{padding:3px 0}
