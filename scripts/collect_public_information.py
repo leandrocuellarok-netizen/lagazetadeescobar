@@ -186,7 +186,8 @@ def render_public_page(stories, now):
 :root{--paper:#eee7d9;--ink:#211d18;--muted:#71695e;--line:#8b8173;--red:#762d28}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Georgia,serif}
 .wrap{width:min(920px,calc(100% - 32px));margin:auto}header{padding:22px 0 14px;border-bottom:3px double var(--ink)}
-.brand{font:34px Georgia,serif}nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line);font:600 13px Arial,sans-serif;text-transform:uppercase}
+.brand{font:34px Georgia,serif}nav{position:sticky;top:0;z-index:1000;display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line);font:600 13px Arial,sans-serif;text-transform:uppercase;background:var(--paper);box-shadow:0 2px 5px rgba(33,29,24,.12)}
+html{scroll-padding-top:64px}
 h1{font-size:34px;margin:26px 0 8px}.notice{background:#e2d8c8;border-left:4px solid var(--red);padding:12px 15px;font-size:13px;color:#51493f}
 .updated{font:12px Arial,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:18px 0}
 .story{padding:18px 0;border-top:1px solid var(--line)}.story h2{font-size:23px;line-height:1.25;margin:6px 0}.featured-section,.latest-section{margin-top:28px}.featured-section>h2,.latest-section>h2{font-size:24px;border-bottom:2px solid var(--ink);padding-bottom:8px}.featured{background:#e7dece;padding:16px;margin:12px 0;border-top:2px solid var(--red)}
@@ -194,12 +195,12 @@ a{color:inherit}a:hover{color:var(--red)}.meta,.source{font:12px Arial,sans-seri
 footer{border-top:3px double var(--ink);padding:20px 0;margin-top:35px;font:12px Arial,sans-serif;color:var(--muted)}
 </style></head><body><div class="wrap">
 <header><a class="brand" href="../">La Gaceta de Escobar</a></header>
-<nav><a href="../">Gaceta</a><a href="./">ACTUALIDAD</a><a href="../radar-empresarial/">Locales destacados</a><a href="../colaboraciones/">Colaboraciones</a></nav>
+<nav aria-label="Secciones principales"><a href="../">Gaceta</a><a href="./">ACTUALIDAD</a><a href="../colaboraciones/">Colaboraciones</a></nav>
 <main><h1>ACTUALIDAD</h1>
 <p class="notice">Esta sección reúne informes especiales de La Gaceta y referencias de información pública reciente. Los informes identifican sus fuentes y distinguen los datos documentados de los aspectos que requieren seguimiento. Los titulares automáticos enlazan a su publicación original y no implican verificación independiente.</p>
 <p class="updated">Actualizado automáticamente: GENERATED · Hora argentina · Ventana: últimas WINDOW horas</p>
 CONTENT
-</main><footer>La Gaceta de Escobar · Recopilación automática de información pública. Los derechos de cada publicación pertenecen a sus respectivos medios.<p><a href="../noticias/">Repositorio</a></p></footer>
+</main><footer>La Gaceta de Escobar · Recopilación automática de información pública. Los derechos de cada publicación pertenecen a sus respectivos medios.<p><a href="../noticias/">Repositorio</a></p><p>Fecha de fundación: 1 de enero de 2027</p></footer>
 </div></body></html>"""
     document = document.replace("GENERATED", generated).replace("WINDOW", str(MAX_AGE_HOURS)).replace("CONTENT", content)
     PUBLIC_PAGE.write_text(document, encoding="utf-8")
