@@ -168,8 +168,9 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
   markers.forEach(m=>map.removeLayer(m));markers=[];
   const cat=document.getElementById('vam-category').value,loc=document.getElementById('vam-locality').value;
   const matching=records.filter(r=>(!cat||r.category===cat)&&(!loc||r.locality===loc));
-  const filtered=matching.filter(r=>Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon)));
-  const unlocated=matching.filter(r=>!Number.isFinite(Number(r.lat))||!Number.isFinite(Number(r.lon)));
+  const hasCoords=r=>r.lat!==null&&r.lat!==undefined&&r.lat!==''&&r.lon!==null&&r.lon!==undefined&&r.lon!==''&&Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon));
+  const filtered=matching.filter(hasCoords);
+  const unlocated=matching.filter(r=>!hasCoords(r));
   const unlocatedEl=document.getElementById('map-unmapped');
   if(unlocatedEl){unlocatedEl.innerHTML=unlocated.length?'<h3>Registros con enlace de mapa · coordenadas no verificadas</h3><ul>'+unlocated.map(r=>'<li><strong>'+esc(r.name)+'</strong> · '+esc(r.category_label||r.category)+' · '+esc(r.locality)+' · '+esc(r.address||'')+' · <a href="'+esc(r.google_maps_url||'#')+'" target="_blank" rel="noopener noreferrer">Abrir mapa</a> · <a href="'+esc(r.source_url||'#')+'" target="_blank" rel="noopener noreferrer">Fuente</a></li>').join('')+'</ul>':'';}
   filtered.forEach(r=>{
