@@ -19,9 +19,7 @@
       "source_name": "Cylex Argentina (directorio de comercios de Garín); coordenadas contrastadas con Near-place",
       "coordinate_source_url": "https://ar.near-place.com/lemon-pie-belgrano-219-1619-avenida-general-belgrano-247-garin",
       "verified_at": "2026-12-02T13:39:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lemon+Pie%2C+Av.+General+Belgrano+219%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina",
-      "phone": "+54 11 6039-9999",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lemon+Pie%2C+Av.+General+Belgrano+219%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina"
     },
     {
       "id": "garin-belgrano-farmacia-kraus",
@@ -36,9 +34,7 @@
       "source_name": "Dirección de Acción Social para el SPB (listado oficial de farmacias adheridas); coordenadas contrastadas con Near-place",
       "coordinate_source_url": "https://ar.near-place.com/farmacia-kraus-av-general-belgrano-380-garin-gran-buenos-aires",
       "verified_at": "2026-12-02T13:39:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Kraus%2C+Av.+General+Belgrano+380%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina",
-      "phone": "+54 348 447-7562",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Kraus%2C+Av.+General+Belgrano+380%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina"
     },
     {
       "id": "garin-belgrano-coto",
@@ -53,10 +49,7 @@
       "source_name": "OpenAlfa Argentina (directorio basado en OpenStreetMap); coordenadas contrastadas con Near-place y ficha Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/coto-avenida-general-belgrano-950-garin",
       "verified_at": "2026-12-02T13:39:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=COTO%2C+Av.+General+Belgrano+950%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina",
-      "phone": "+54 348 462-4625",
-      "website": "https://www.coto.com.ar/",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=COTO%2C+Av.+General+Belgrano+950%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina"
     },
     {
       "id": "loma-verde-plaza-industrial-escobar",
@@ -71,10 +64,7 @@
       "source_name": "Navarrete Propiedades: ficha del emprendimiento, dirección y localidad; coordenadas del objeto industrial de OpenStreetMap consultadas mediante Mapcarta",
       "coordinate_source_url": "https://mapcarta.com/es/W1135593555",
       "verified_at": "2026-12-02T19:56:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Industrial+Escobar%2C+Panamericana+km+57.5%2C+Loma+Verde%2C+Escobar%2C+Argentina",
-      "website": "https://www.plazaindustrial.com.ar/",
-      "status": "publicado",
-      "coordinate_note": "Punto representativo del polígono industrial OSM way 1135593555; no representa la entrada ni una empresa individual."
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Industrial+Escobar%2C+Panamericana+km+57.5%2C+Loma+Verde%2C+Escobar%2C+Argentina"
     },
     {
       "id": "garin-aroma-pizza",
@@ -89,10 +79,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/meal-takeaway-nearby-aroma-pizza-avenida-fructuoso-diaz-630-escobar/de",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aroma%20Pizza%2C%20Av.%20Fructuoso%20D%C3%ADaz%20630%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado",
-      "featured": true,
-      "featured_note": "Mención especial de La Gaceta. Google Maps registra 4,3/5 y 295 reseñas en la consulta del 25/12/2026."
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aroma%20Pizza%2C%20Av.%20Fructuoso%20D%C3%ADaz%20630%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-farmacia-lopez",
@@ -107,8 +94,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/farmacia-lopez-bv-presidente-peron-905-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia%20L%C3%B3pez%2C%20Bv.%20Presidente%20Per%C3%B3n%20905%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia%20L%C3%B3pez%2C%20Bv.%20Presidente%20Per%C3%B3n%20905%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-farmacia-tudino",
@@ -123,8 +109,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/pharmacy-nearby-farmacia-tudino-mateo-churich-237-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacias%20Pozuelo%20-%20Sucursal%20Tudino%2C%20Mateo%20Churich%20237%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacias%20Pozuelo%20-%20Sucursal%20Tudino%2C%20Mateo%20Churich%20237%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-la-granja",
@@ -139,8 +124,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/la-granja-osvaldo-enrique-cigliutti-201-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Granja%20%C2%B7%20Veterinaria%20%26%20Pet%20Shop%2C%20Osvaldo%20Enrique%20Cigliutti%20201%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Granja%20%C2%B7%20Veterinaria%20%26%20Pet%20Shop%2C%20Osvaldo%20Enrique%20Cigliutti%20201%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-comercial-cmp",
@@ -155,8 +139,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/comercial-cmp-colectora-oeste-1166-autopista-panamericana-km-40-ramal-escobar-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=COMERCIAL%20CMP%2C%20Colectora%20Oeste%201166%2C%20Panamericana%20km%2040%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=COMERCIAL%20CMP%2C%20Colectora%20Oeste%201166%2C%20Panamericana%20km%2040%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-subway",
@@ -171,8 +154,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/meal_takeaway-nearby-subway-garin-b1619jgl-mateo-churich-602-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Subway%20Gar%C3%ADn%2C%20Mateo%20Churich%20602%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Subway%20Gar%C3%ADn%2C%20Mateo%20Churich%20602%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-mi-gusto",
@@ -187,8 +169,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/restaurant-nearby-mi-gusto-garin-b1619avp-avenida-general-belgrano-759-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mi%20Gusto%20Gar%C3%ADn%2C%20Av.%20General%20Belgrano%20759%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mi%20Gusto%20Gar%C3%ADn%2C%20Av.%20General%20Belgrano%20759%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-distribuidora-km40",
@@ -203,8 +184,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/supermarket-nearby-distribuidora-km-40-colectora-oeste-ramal-escobar-1890-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Distribuidora%20KM%2040%2C%20Colectora%20Oeste%20Ramal%20Escobar%201890%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Distribuidora%20KM%2040%2C%20Colectora%20Oeste%20Ramal%20Escobar%201890%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-lo-d-pelu",
@@ -219,8 +199,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/supermarket-nearby-lo-d-pelu-jorge-testa-715-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lo%20D%20Pelu%2C%20Jorge%20Testa%20715%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lo%20D%20Pelu%2C%20Jorge%20Testa%20715%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-ferreteria-bulonera-todo",
@@ -235,8 +214,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/hardware_store-nearby-ferreteria-y-bulonera-todo-cbo-1sullings-1027-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ferreter%C3%ADa%20y%20Bulonera%20Todo%2C%20Cabo%20Primero%20Sullings%201027%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ferreter%C3%ADa%20y%20Bulonera%20Todo%2C%20Cabo%20Primero%20Sullings%201027%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-supermercado-tres-hermanos",
@@ -251,8 +229,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/supermarket-nearby-supermercado-los-tres-hermanos-2600-tomas-marquez-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supermercado%20Los%20Tres%20Hermanos%2C%20Tom%C3%A1s%20M%C3%A1rquez%202600%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supermercado%20Los%20Tres%20Hermanos%2C%20Tom%C3%A1s%20M%C3%A1rquez%202600%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-autoservicio-tomas-marquez",
@@ -267,8 +244,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/supermarket-nearby-autoservicio-tomas-marquez-2601-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Autoservicio%20Tom%C3%A1s%20M%C3%A1rquez%2C%20Tom%C3%A1s%20M%C3%A1rquez%202601%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Autoservicio%20Tom%C3%A1s%20M%C3%A1rquez%2C%20Tom%C3%A1s%20M%C3%A1rquez%202601%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-supermercado-chino",
@@ -283,8 +259,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/supermarket-nearby-supermercado-chino-b1619dbi-cayetano-bourdet-2617-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supermercado%20Chino%2C%20Cayetano%20Bourdet%202617%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supermercado%20Chino%2C%20Cayetano%20Bourdet%202617%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-yao-aihe",
@@ -299,8 +274,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/supermarket-nearby-yao-aihe-cayetano-bourdet-2725-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yao%20Aihe%2C%20Cayetano%20Bourdet%202725%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yao%20Aihe%2C%20Cayetano%20Bourdet%202725%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-carnes-garin",
@@ -315,8 +289,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/store-nearby-carnes-garin-avenida-fructuoso-diaz-701-gran-buenos-aires",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Carnes%20Gar%C3%ADn%2C%20Av.%20Fructuoso%20D%C3%ADaz%20701%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Carnes%20Gar%C3%ADn%2C%20Av.%20Fructuoso%20D%C3%ADaz%20701%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-veterinaria-garin",
@@ -331,8 +304,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/veterinary_care-nearby-veterinaria-garin-2-de-abril-de-1982-173-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Veterinaria%20Gar%C3%ADn%2C%202%20de%20Abril%20de%201982%20173%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Veterinaria%20Gar%C3%ADn%2C%202%20de%20Abril%20de%201982%20173%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "garin-ferreteria-cabildo",
@@ -347,8 +319,7 @@
       "source_name": "Directorio local con domicilio y coordenadas; enlace de ubicación individual a Google Maps",
       "coordinate_source_url": "https://ar.near-place.com/ferreteria-cabildo-cabildo-2954-garin",
       "verified_at": "2026-12-25T21:45:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ferreter%C3%ADa%20Cabildo%2C%20Cabildo%202954%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ferreter%C3%ADa%20Cabildo%2C%20Cabildo%202954%2C%20Gar%C3%ADn%2C%20Partido%20de%20Escobar%2C%20Buenos%20Aires%2C%20Argentina"
     },
     {
       "id": "savio-farmacia-mianfa",
@@ -363,8 +334,7 @@
       "source_name": "Farmacias de Turno Ya; dirección contrastada con cartillas de obras sociales; coordenadas del enlace Google Maps",
       "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=-34.41080400%2C-58.77247500",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Mianfa+SCS+Ruta+26+1368+Maquinista+Savio+Escobar",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Mianfa+SCS+Ruta+26+1368+Maquinista+Savio+Escobar"
     },
     {
       "id": "savio-farmacia-gonzalve-laboratorio",
@@ -379,8 +349,7 @@
       "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
       "coordinate_source_url": "https://ar.near-place.com/farmacia-gonzalve-laboratorio-ruta-provincial-26-2495-maquinista-savio",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Gonzalve+Laboratorio+Ruta+Provincial+26+2495+Maquinista+Savio",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Gonzalve+Laboratorio+Ruta+Provincial+26+2495+Maquinista+Savio"
     },
     {
       "id": "garin-farmacia-koiffman",
@@ -395,8 +364,7 @@
       "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
       "coordinate_source_url": "https://ar.near-place.com/farmacia-koiffman-pte-peron-485-garin",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Koiffman+Presidente+Peron+485+Garin",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Koiffman+Presidente+Peron+485+Garin"
     },
     {
       "id": "garin-farmacia-casiro",
@@ -411,8 +379,7 @@
       "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; listado de farmacias adheridas",
       "coordinate_source_url": "https://ar.near-place.com/pharmacy-nearby-farmacia-casiro-cabildo-2948-garin",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Casiro+Cabildo+2948+Garin",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Casiro+Cabildo+2948+Garin"
     },
     {
       "id": "maschwitz-farmacia-estrada",
@@ -427,8 +394,7 @@
       "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
       "coordinate_source_url": "https://ar.near-place.com/pharmacy-nearby-farmacia-estrada-chacabuco-1027-ingeniero-maschwitz",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Estrada+Chacabuco+1027+Ingeniero+Maschwitz",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Estrada+Chacabuco+1027+Ingeniero+Maschwitz"
     },
     {
       "id": "maschwitz-northfarma",
@@ -443,8 +409,7 @@
       "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; registro de farmacias OSFATLyF",
       "coordinate_source_url": "https://ar.near-place.com/pharmacy-nearby-northfarma-scs-colectora-este-ramal-escobar-2451-ingeniero-maschwitz",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Northfarma+SCS+Colectora+Este+2451+Ingeniero+Maschwitz",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Northfarma+SCS+Colectora+Este+2451+Ingeniero+Maschwitz"
     },
     {
       "id": "escobar-farmacia-mb",
@@ -459,8 +424,7 @@
       "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; ficha Google Maps consultada",
       "coordinate_source_url": "https://ar.near-place.com/farmacia-mb-fzj-jaun-p-asborno-498-belen-de-escobar/de",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+MB+Juan+P+Asborno+498+Belen+de+Escobar",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+MB+Juan+P+Asborno+498+Belen+de+Escobar"
     },
     {
       "id": "escobar-farmacia-mantoan",
@@ -475,8 +439,7 @@
       "source_name": "OpenStreetMap, consultado mediante Mapcarta: farmacia identificada, domicilio y coordenadas",
       "coordinate_source_url": "https://www.openstreetmap.org/node/829645649",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Mantoan+Mateo+Gelves+404+Belen+de+Escobar",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Mantoan+Mateo+Gelves+404+Belen+de+Escobar"
     },
     {
       "id": "loma-verde-farmacia-loma-verde",
@@ -491,8 +454,7 @@
       "source_name": "Near-place: ficha de farmacia, domicilio y coordenadas; registro de farmacias adheridas",
       "coordinate_source_url": "https://ar.near-place.com/farmacia-loma-verde-rn9-km-555-colectora-este-y-calle-117-loma-verde-belen-de-escobar",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Loma+Verde+RN9+Km+55.5+Colectora+Este+Calle+117",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Loma+Verde+RN9+Km+55.5+Colectora+Este+Calle+117"
     },
     {
       "id": "matheu-farmacia-martin",
@@ -507,8 +469,7 @@
       "source_name": "Farmacias de Turno Ya: ficha de farmacia, domicilio y enlace de coordenadas de Google Maps",
       "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=-34.38404000%2C-58.82558600",
       "verified_at": "2026-12-26T10:24:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Martin+Av+Sarmiento+13+Matheu+Escobar",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Martin+Av+Sarmiento+13+Matheu+Escobar"
     },
     {
       "id": "loma-verde-amapola-mates",
@@ -520,8 +481,7 @@
       "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
       "source_name": "Municipalidad de Escobar — Comercios locales",
       "verified_at": "2026-12-31T23:56:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Los+Laureles+1048%2C+Loma+Verde%2C+Escobar%2C+Buenos+Aires",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Los+Laureles+1048%2C+Loma+Verde%2C+Escobar%2C+Buenos+Aires"
     },
     {
       "id": "matheu-motobel-escobar",
@@ -533,8 +493,7 @@
       "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
       "source_name": "Municipalidad de Escobar — Comercios locales",
       "verified_at": "2026-12-31T23:56:00-03:00",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Juan+Le%C3%B3n+304%2C+Matheu%2C+Escobar%2C+Buenos+Aires",
-      "status": "publicado"
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Juan+Le%C3%B3n+304%2C+Matheu%2C+Escobar%2C+Buenos+Aires"
     }
   ],
   "coverage_notes": {
