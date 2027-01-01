@@ -6,7 +6,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MENU = [
     ("Gaceta", "index.html"),
     ("ACTUALIDAD", "actualidad-automatica/"),
-    ("Locales destacados", "radar-empresarial/"),
     ("Colaboraciones", "colaboraciones/"),
 ]
 
@@ -30,11 +29,18 @@ for page in ROOT.rglob("*.html"):
     repo_href = os.path.relpath(ROOT / "noticias" / "index.html", page.parent).replace(os.sep, "/")
     footer_pattern = re.compile(r'<footer\b[^>]*>.*?</footer>', re.I | re.S)
     footer = footer_pattern.search(content)
-    if footer and "Repositorio" not in footer.group(0):
-        replacement = footer.group(0).replace(
-            "</footer>",
-            f'<p><a href="{repo_href}">Repositorio</a></p></footer>'
-        )
-        content = content[:footer.start()] + replacement + content[footer.end():]
+    if footer:
+        footer_html = footer.group(0)
+        if "Repositorio" not in footer_html:
+            footer_html = footer_html.replace(
+                "</footer>",
+                f'<p><a href="{repo_href}">Repositorio</a></p></footer>'
+            )
+        if "Fecha de fundación: 1 de enero de 2027" not in footer_html:
+            footer_html = footer_html.replace(
+                "</footer>",
+                '<p>Fecha de fundación: 1 de enero de 2027</p></footer>'
+            )
+        content = content[:footer.start()] + footer_html + content[footer.end():]
 
     page.write_text(content, encoding="utf-8")
