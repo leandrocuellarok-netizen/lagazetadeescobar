@@ -11,7 +11,9 @@ a:hover{color:#72502f}
 .brand{display:block;font:clamp(42px,8vw,78px)/1 'UnifrakturMaguntia',serif;text-decoration:none;margin:5px 0 0}
 .motto{font:italic 12px 'Libre Baskerville',serif;margin:3px 0 13px}
 .rule{height:8px;border-top:3px double var(--ink);border-bottom:1px solid var(--ink)}
-.site-nav{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:11px 0;border-bottom:3px double var(--ink);font:600 12px 'Oswald',sans-serif;text-transform:uppercase}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+.site-nav{position:sticky;top:0;z-index:1000;isolation:isolate;display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:11px 0;border-bottom:3px double var(--ink);font:600 12px 'Oswald',sans-serif;text-transform:uppercase;background:var(--paper);box-shadow:0 2px 5px rgba(33,29,24,.12)}
+.story[id],.archive-group[id]{scroll-margin-top:64px}
 .site-nav a{text-decoration:none}
 .editionline{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font:11px 'Oswald',sans-serif;text-transform:uppercase;color:var(--muted)}
 .story{max-width:790px;margin:38px auto 54px}
