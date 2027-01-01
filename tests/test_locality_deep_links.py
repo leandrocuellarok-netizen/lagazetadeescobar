@@ -57,7 +57,7 @@ class TestLocalityDeepLinks(unittest.TestCase):
             self.assertTrue(href.startswith("noticias/?localidad="))
             self.assertEqual(parse_qs(urlsplit(href).query).get("localidad"), [label])
 
-        self.assertIn("El Cazador y Puerto Paraná se incluyen dentro de Belén de Escobar", homepage)
+        self.assertNotIn("El Cazador y Puerto Paraná se incluyen dentro de Belén de Escobar", homepage)
         self.assertNotIn("Maquinista Francisco Savio", homepage)
 
     def test_archive_applies_locality_query_parameter(self):
