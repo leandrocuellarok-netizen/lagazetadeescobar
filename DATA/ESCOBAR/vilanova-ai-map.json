@@ -2,7 +2,7 @@
   "schema_version": 1,
   "product": "Vilanova AI Map Escobar",
   "description": "Directorio geográfico de comercios, empresas, universidades, centros culturales e instituciones municipales del Partido de Escobar.",
-  "updated_at": "2026-12-26T10:24:00-03:00",
+  "updated_at": "2026-12-31T23:56:00-03:00",
   "attribution": "Cartografía base © OpenStreetMap contributors. Los registros deben incluir fuente verificable y fecha de última verificación.",
   "policy": "No extraer ni copiar masivamente datos de Google Maps. Usar Google Maps únicamente como enlace externo de consulta. Incorporar registros con ubicación comprobada desde fuentes institucionales, directorios abiertos, OpenStreetMap u otras fuentes autorizadas.",
   "places": [
@@ -508,6 +508,32 @@
       "coordinate_source_url": "https://www.google.com/maps/dir/?api=1&destination=-34.38404000%2C-58.82558600",
       "verified_at": "2026-12-26T10:24:00-03:00",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Martin+Av+Sarmiento+13+Matheu+Escobar",
+      "status": "publicado"
+    },
+    {
+      "id": "loma-verde-amapola-mates",
+      "name": "Amapola",
+      "category": "comercio",
+      "category_label": "Mates y artesanías",
+      "locality": "Loma Verde",
+      "address": "Los Laureles 1048, Loma Verde, Escobar, Buenos Aires, Argentina",
+      "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+      "source_name": "Municipalidad de Escobar — Comercios locales",
+      "verified_at": "2026-12-31T23:56:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Los+Laureles+1048%2C+Loma+Verde%2C+Escobar%2C+Buenos+Aires",
+      "status": "publicado"
+    },
+    {
+      "id": "matheu-motobel-escobar",
+      "name": "Motobel Escobar",
+      "category": "comercio",
+      "category_label": "Motos",
+      "locality": "Matheu",
+      "address": "Juan León 304, Matheu, Escobar, Buenos Aires, Argentina",
+      "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+      "source_name": "Municipalidad de Escobar — Comercios locales",
+      "verified_at": "2026-12-31T23:56:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Juan+Le%C3%B3n+304%2C+Matheu%2C+Escobar%2C+Buenos+Aires",
       "status": "publicado"
     }
   ],
