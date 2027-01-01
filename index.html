@@ -69,7 +69,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 
 
 #destacadas-mes{border-top:0;padding-top:8px}.monthly-highlights .article{background:rgba(255,255,255,.12);padding:12px;border:1px solid var(--line)}
-.map-intro{max-width:850px;font-size:14px;color:#51493f}.map-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:13px 0;font:12px 'Oswald',sans-serif;text-transform:uppercase}.map-toolbar select{background:var(--paper2);border:1px solid var(--line);padding:8px 10px;color:var(--ink);font:13px 'Libre Baskerville',serif}.map-toolbar label{font-weight:700}.map-loading{padding:20px;text-align:center;color:var(--muted)}#vilanova-map{height:470px;border:1px solid var(--ink);background:#e4ddce;z-index:1}.map-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:11px 'Oswald',sans-serif;color:var(--muted);padding:8px 0}.map-note{font-size:11px;color:var(--muted);max-width:900px}.leaflet-popup-content{font:13px/1.5 'Libre Baskerville',serif}.leaflet-popup-content a{color:var(--red);text-decoration:underline}.featured-map-marker{background:#762d28;border:2px solid #fff;border-radius:50%;color:#fff;text-align:center;font:700 17px/24px Arial;box-shadow:0 1px 6px rgba(0,0,0,.45)}.featured-map-marker span{display:block}.pharmacy-map-marker{background:#176b45;border:2px solid #fff;border-radius:50%;color:#fff;text-align:center;font:18px/26px Arial;box-shadow:0 1px 6px rgba(0,0,0,.45)}.pharmacy-map-marker span{display:block}.pizza-map-marker{background:#fff4d8;border:3px solid #762d28;border-radius:50%;color:#211d18;text-align:center;font:34px/48px Arial;box-shadow:0 2px 8px rgba(0,0,0,.5);width:52px!important;height:52px!important}.pizza-map-marker span{display:block}
+.map-intro{max-width:850px;font-size:14px;color:#51493f}.map-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:13px 0;font:12px 'Oswald',sans-serif;text-transform:uppercase}.map-toolbar select{background:var(--paper2);border:1px solid var(--line);padding:8px 10px;color:var(--ink);font:13px 'Libre Baskerville',serif}.map-toolbar label{font-weight:700}.map-loading{padding:20px;text-align:center;color:var(--muted)}#vilanova-map{height:470px;border:1px solid var(--ink);background:#e4ddce;z-index:1}.map-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:11px 'Oswald',sans-serif;color:var(--muted);padding:8px 0}.map-note{font-size:11px;color:var(--muted);max-width:900px}.map-unlocated{margin:10px 0 0;padding:10px 12px;border:1px solid var(--line);background:rgba(255,255,255,.14);font-size:12px}.map-unlocated h3{font:600 13px Oswald,sans-serif;text-transform:uppercase;margin:0 0 6px}.map-unlocated ul{margin:0;padding-left:18px}.map-unlocated li{margin:4px 0}.map-unlocated a{text-decoration:underline;text-underline-offset:2px;color:var(--red)}.leaflet-popup-content{font:13px/1.5 'Libre Baskerville',serif}.leaflet-popup-content a{color:var(--red);text-decoration:underline}.featured-map-marker{background:#762d28;border:2px solid #fff;border-radius:50%;color:#fff;text-align:center;font:700 17px/24px Arial;box-shadow:0 1px 6px rgba(0,0,0,.45)}.featured-map-marker span{display:block}.pharmacy-map-marker{background:#176b45;border:2px solid #fff;border-radius:50%;color:#fff;text-align:center;font:18px/26px Arial;box-shadow:0 1px 6px rgba(0,0,0,.45)}.pharmacy-map-marker span{display:block}.pizza-map-marker{background:#fff4d8;border:3px solid #762d28;border-radius:50%;color:#211d18;text-align:center;font:34px/48px Arial;box-shadow:0 2px 8px rgba(0,0,0,.5);width:52px!important;height:52px!important}.pizza-map-marker span{display:block}
 @media(max-width:600px){#vilanova-map{height:390px}.map-toolbar{align-items:stretch}.map-toolbar select{flex:1;min-width:45%}}
 .coming-soon{font:600 12px 'Oswald',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red);text-align:center;margin:16px 0 0}
 .media-friend{text-align:right;margin:12px 0 0;font:12px 'Oswald',sans-serif;letter-spacing:.04em}.media-friend a{color:var(--muted);text-decoration:none}.media-friend a:hover{color:var(--red);text-decoration:underline}
@@ -115,6 +115,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
   <label for="vam-locality">Localidad</label><select id="vam-locality"><option value="">Todas</option><option>Belén de Escobar</option><option>Garín</option><option>Ingeniero Maschwitz</option><option>Maquinista Savio</option><option>Matheu</option><option>Loma Verde</option><option>24 de Febrero</option></select>
  </div>
  <div id="vilanova-map" role="region" aria-label="Mapa interactivo de comercios e instituciones del Partido de Escobar"><p class="map-loading">Cargando cartografía abierta…</p></div>
+ <div id="map-unmapped" class="map-unlocated" aria-live="polite"></div>
  <div class="map-foot"><span>Cartografía © OpenStreetMap contributors</span><span id="map-status" role="status" aria-live="polite">Preparando puntos del mapa…</span></div>
 </section>
 <section class="section monthly-highlights" id="destacadas-mes">
@@ -166,7 +167,11 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
  function draw(){
   markers.forEach(m=>map.removeLayer(m));markers=[];
   const cat=document.getElementById('vam-category').value,loc=document.getElementById('vam-locality').value;
-  const filtered=records.filter(r=>(!cat||r.category===cat)&&(!loc||r.locality===loc)&&Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon)));
+  const matching=records.filter(r=>(!cat||r.category===cat)&&(!loc||r.locality===loc));
+  const filtered=matching.filter(r=>Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon)));
+  const unlocated=matching.filter(r=>!Number.isFinite(Number(r.lat))||!Number.isFinite(Number(r.lon)));
+  const unlocatedEl=document.getElementById('map-unmapped');
+  if(unlocatedEl){unlocatedEl.innerHTML=unlocated.length?'<h3>Registros con enlace de mapa · coordenadas no verificadas</h3><ul>'+unlocated.map(r=>'<li><strong>'+esc(r.name)+'</strong> · '+esc(r.category_label||r.category)+' · '+esc(r.locality)+' · '+esc(r.address||'')+' · <a href="'+esc(r.google_maps_url||'#')+'" target="_blank" rel="noopener noreferrer">Abrir mapa</a> · <a href="'+esc(r.source_url||'#')+'" target="_blank" rel="noopener noreferrer">Fuente</a></li>').join('')+'</ul>':'';}
   filtered.forEach(r=>{
    const google=r.google_maps_url||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([r.name,r.address,r.locality,'Buenos Aires'].filter(Boolean).join(', ')));
    const featureNote=r.featured_note?'<br><strong>'+esc(r.featured_note)+'</strong>':'';
@@ -177,7 +182,7 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
    const marker=L.marker([Number(r.lat),Number(r.lon)],icon?{icon,title:r.name,alt:r.name}: {title:r.name,alt:r.name}).bindPopup(popup).addTo(map);markers.push(marker);
   });
   const status=document.getElementById('map-status');
-  if(status)status.textContent=filtered.length+' de '+records.length+' puntos visibles';
+  if(status)status.textContent=matching.length+' de '+records.length+' registros filtrados · '+filtered.length+' marcadores y '+unlocated.length+' enlaces sin coordenadas verificadas';
   if(markers.length>1){const group=L.featureGroup(markers);map.fitBounds(group.getBounds().pad(0.12),{maxZoom:14});}
   else if(markers.length===1){map.setView(markers[0].getLatLng(),15);}
   else{map.setView([-34.35,-58.75],11);}
