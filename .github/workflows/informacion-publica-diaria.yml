@@ -44,5 +44,16 @@ jobs:
             echo "No hay cambios nuevos para incorporar."
           else
             git commit -m "Incorporar relevamiento diario de información pública"
-            git push origin main
+            # Reintegrar cambios concurrentes antes de publicar para evitar non-fast-forward.
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push rechazado; se reintentará sobre el main actualizado (intento $attempt/3)."
+              sleep $((attempt * 3))
+            done
+            echo "No se pudo publicar después de tres intentos."
+            exit 1
           fi
